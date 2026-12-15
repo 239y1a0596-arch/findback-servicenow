@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="one_api_feature">
+    <one_api_feature action="INSERT_OR_UPDATE">
+        <input_processor display_value="OneExtendGenericCapabilityRequestProcessor">a7eb538353111110c271ddeeff7b12a8</input_processor>
+        <name>ffd5d14b08c113107f44a17f2a77393a</name>
+        <output_processor display_value="OneExtendCapabilityResponseProcessor">3a90ff027f50121032d293f10d866518</output_processor>
+        <short_description>Auto Generated </short_description>
+        <sys_class_name>one_api_feature</sys_class_name>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 16:31:03</sys_created_on>
+        <sys_id>0fa79d0f08c113107f44a17f2a7739fd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>ffd5d14b08c113107f44a17f2a77393a</sys_name>
+        <sys_package display_value="FindBack" source="x_snc_findback">69177c3195c913107f448240c9fd199e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_update_name>one_api_feature_0fa79d0f08c113107f44a17f2a7739fd</sys_update_name>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 16:31:03</sys_updated_on>
+    </one_api_feature>
+</record_update>

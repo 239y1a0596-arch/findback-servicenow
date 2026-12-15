@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_nowassist_skill_config">
+    <sn_nowassist_skill_config action="INSERT_OR_UPDATE">
+        <active>false</active>
+        <description><![CDATA[Compares a claimant answer with hidden identifying marks and advises the administrator.]]></description>
+        <edited_in_nask>false</edited_in_nask>
+        <in_product_active>false</in_product_active>
+        <in_product_roles/>
+        <internal_name>findback_answer_check_v2.c8e5d14b08c113107f44a17f2a773961</internal_name>
+        <is_template>false</is_template>
+        <name>FindBack Answer Check v2</name>
+        <nap_skill_applicability/>
+        <order>100</order>
+        <parent/>
+        <skill_family display_value="Other">a5efaf1c93764210aa5730f16489186d</skill_family>
+        <skill_id>f3d5d14b08c113107f44a17f2a773924</skill_id>
+        <skill_table>sys_one_extend_capability</skill_table>
+        <state>1</state>
+        <success_message/>
+        <sys_class_name>sn_nowassist_skill_config</sys_class_name>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 16:23:12</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>c8e5d14b08c113107f44a17f2a773961</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>FindBack Answer Check v2</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="FindBack" source="x_snc_findback">69177c3195c913107f448240c9fd199e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_update_name>sn_nowassist_skill_config_c8e5d14b08c113107f44a17f2a773961</sys_update_name>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 16:38:11</sys_updated_on>
+    </sn_nowassist_skill_config>
+    <sys_translated_text action="delete_multiple" query="documentkey=c8e5d14b08c113107f44a17f2a773961"/>
+</record_update>

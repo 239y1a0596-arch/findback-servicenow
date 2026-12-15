@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_nowassist_skill_config_status">
+    <sn_nowassist_skill_config_status action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <in_mobile_active>false</in_mobile_active>
+        <in_mobile_roles/>
+        <in_product_active>false</in_product_active>
+        <in_product_roles/>
+        <skill_config display_value="FindBack Match Finder">2410d352b54913107f446a934dd0dce6</skill_config>
+        <sys_class_name>sn_nowassist_skill_config_status</sys_class_name>
+        <sys_created_by>shirisha.m</sys_created_by>
+        <sys_created_on>2026-12-11 17:21:39</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>6410d352b54913107f446a934dd0dce8</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="FindBack" source="x_snc_findback">69177c3195c913107f448240c9fd199e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_update_name>sn_nowassist_skill_config_status_6410d352b54913107f446a934dd0dce8</sys_update_name>
+        <sys_updated_by>shirisha.m</sys_updated_by>
+        <sys_updated_on>2026-12-11 17:52:54</sys_updated_on>
+    </sn_nowassist_skill_config_status>
+</record_update>

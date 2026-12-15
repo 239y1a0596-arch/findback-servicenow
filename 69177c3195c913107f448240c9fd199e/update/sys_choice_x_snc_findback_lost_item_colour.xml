@@ -1,0 +1,300 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_choice action="INSERT_OR_UPDATE" field="colour" table="x_snc_findback_lost_item" version="3">
+        <sys_choice_set action="INSERT_OR_UPDATE">
+            <element>colour</element>
+            <name>x_snc_findback_lost_item</name>
+            <sys_class_name>sys_choice_set</sys_class_name>
+            <sys_created_by>mythili.k</sys_created_by>
+            <sys_created_on>2026-12-12 16:09:57</sys_created_on>
+            <sys_id>0849c4fa918d13107f44b853a171bac7</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>colour</sys_name>
+            <sys_package display_value="FindBack" source="x_snc_findback">69177c3195c913107f448240c9fd199e</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+            <sys_update_name>sys_choice_x_snc_findback_lost_item_colour</sys_update_name>
+            <sys_updated_by>mythili.k</sys_updated_by>
+            <sys_updated_on>2026-12-12 16:09:57</sys_updated_on>
+        </sys_choice_set>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>colour</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Black</label>
+            <language>en</language>
+            <name>x_snc_findback_lost_item</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>mythili.k</sys_created_by>
+            <sys_created_on>2026-12-12 16:09:56</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>cc49c4fa918d13107f44b853a171bac6</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>mythili.k</sys_updated_by>
+            <sys_updated_on>2026-12-12 16:09:56</sys_updated_on>
+            <value>Black</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>colour</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>White</label>
+            <language>en</language>
+            <name>x_snc_findback_lost_item</name>
+            <sequence>1</sequence>
+            <synonyms/>
+            <sys_created_by>mythili.k</sys_created_by>
+            <sys_created_on>2026-12-12 16:09:57</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>8849c4fa918d13107f44b853a171bac8</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>mythili.k</sys_updated_by>
+            <sys_updated_on>2026-12-12 16:09:57</sys_updated_on>
+            <value>White</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>colour</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Grey</label>
+            <language>en</language>
+            <name>x_snc_findback_lost_item</name>
+            <sequence>2</sequence>
+            <synonyms/>
+            <sys_created_by>mythili.k</sys_created_by>
+            <sys_created_on>2026-12-12 16:09:57</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>0849ccfa918d13107f44b853a171ba38</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>mythili.k</sys_updated_by>
+            <sys_updated_on>2026-12-12 16:09:57</sys_updated_on>
+            <value>Grey</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>colour</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Silver</label>
+            <language>en</language>
+            <name>x_snc_findback_lost_item</name>
+            <sequence>3</sequence>
+            <synonyms/>
+            <sys_created_by>mythili.k</sys_created_by>
+            <sys_created_on>2026-12-12 16:09:57</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>c449ccfa918d13107f44b853a171ba39</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>mythili.k</sys_updated_by>
+            <sys_updated_on>2026-12-12 16:09:57</sys_updated_on>
+            <value>Silver</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>colour</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Blue</label>
+            <language>en</language>
+            <name>x_snc_findback_lost_item</name>
+            <sequence>4</sequence>
+            <synonyms/>
+            <sys_created_by>mythili.k</sys_created_by>
+            <sys_created_on>2026-12-12 16:09:57</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>8449ccfa918d13107f44b853a171ba3a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>mythili.k</sys_updated_by>
+            <sys_updated_on>2026-12-12 16:09:57</sys_updated_on>
+            <value>Blue</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>colour</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Red</label>
+            <language>en</language>
+            <name>x_snc_findback_lost_item</name>
+            <sequence>5</sequence>
+            <synonyms/>
+            <sys_created_by>mythili.k</sys_created_by>
+            <sys_created_on>2026-12-12 16:09:57</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>4449ccfa918d13107f44b853a171ba3b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>mythili.k</sys_updated_by>
+            <sys_updated_on>2026-12-12 16:09:57</sys_updated_on>
+            <value>Red</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>colour</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Green</label>
+            <language>en</language>
+            <name>x_snc_findback_lost_item</name>
+            <sequence>6</sequence>
+            <synonyms/>
+            <sys_created_by>mythili.k</sys_created_by>
+            <sys_created_on>2026-12-12 16:09:57</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>0449ccfa918d13107f44b853a171ba3c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>mythili.k</sys_updated_by>
+            <sys_updated_on>2026-12-12 16:09:57</sys_updated_on>
+            <value>Green</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>colour</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Yellow</label>
+            <language>en</language>
+            <name>x_snc_findback_lost_item</name>
+            <sequence>7</sequence>
+            <synonyms/>
+            <sys_created_by>mythili.k</sys_created_by>
+            <sys_created_on>2026-12-12 16:09:57</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>c049ccfa918d13107f44b853a171ba3d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>mythili.k</sys_updated_by>
+            <sys_updated_on>2026-12-12 16:09:57</sys_updated_on>
+            <value>Yellow</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>colour</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Pink</label>
+            <language>en</language>
+            <name>x_snc_findback_lost_item</name>
+            <sequence>8</sequence>
+            <synonyms/>
+            <sys_created_by>mythili.k</sys_created_by>
+            <sys_created_on>2026-12-12 16:09:57</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>8049ccfa918d13107f44b853a171ba3e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>mythili.k</sys_updated_by>
+            <sys_updated_on>2026-12-12 16:09:57</sys_updated_on>
+            <value>Pink</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>colour</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Purple</label>
+            <language>en</language>
+            <name>x_snc_findback_lost_item</name>
+            <sequence>9</sequence>
+            <synonyms/>
+            <sys_created_by>mythili.k</sys_created_by>
+            <sys_created_on>2026-12-12 16:09:57</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>4049ccfa918d13107f44b853a171ba3f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>mythili.k</sys_updated_by>
+            <sys_updated_on>2026-12-12 16:09:57</sys_updated_on>
+            <value>Purple</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>colour</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Brown</label>
+            <language>en</language>
+            <name>x_snc_findback_lost_item</name>
+            <sequence>10</sequence>
+            <synonyms/>
+            <sys_created_by>mythili.k</sys_created_by>
+            <sys_created_on>2026-12-12 16:09:57</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>0049ccfa918d13107f44b853a171ba40</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>mythili.k</sys_updated_by>
+            <sys_updated_on>2026-12-12 16:09:57</sys_updated_on>
+            <value>Brown</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>colour</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Gold</label>
+            <language>en</language>
+            <name>x_snc_findback_lost_item</name>
+            <sequence>11</sequence>
+            <synonyms/>
+            <sys_created_by>mythili.k</sys_created_by>
+            <sys_created_on>2026-12-12 16:09:57</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>cc49ccfa918d13107f44b853a171ba40</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>mythili.k</sys_updated_by>
+            <sys_updated_on>2026-12-12 16:09:57</sys_updated_on>
+            <value>Gold</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>colour</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Multicolor</label>
+            <language>en</language>
+            <name>x_snc_findback_lost_item</name>
+            <sequence>12</sequence>
+            <synonyms/>
+            <sys_created_by>mythili.k</sys_created_by>
+            <sys_created_on>2026-12-12 16:09:57</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>8c49ccfa918d13107f44b853a171ba41</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>mythili.k</sys_updated_by>
+            <sys_updated_on>2026-12-12 16:09:57</sys_updated_on>
+            <value>Multicolor</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>colour</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Other</label>
+            <language>en</language>
+            <name>x_snc_findback_lost_item</name>
+            <sequence>13</sequence>
+            <synonyms/>
+            <sys_created_by>mythili.k</sys_created_by>
+            <sys_created_on>2026-12-12 16:09:57</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>4c49ccfa918d13107f44b853a171ba42</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>mythili.k</sys_updated_by>
+            <sys_updated_on>2026-12-12 16:09:57</sys_updated_on>
+            <value>Other</value>
+        </sys_choice>
+    </sys_choice>
+</record_update>

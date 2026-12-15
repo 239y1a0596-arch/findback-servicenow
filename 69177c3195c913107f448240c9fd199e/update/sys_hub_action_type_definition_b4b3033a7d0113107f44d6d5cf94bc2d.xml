@@ -1,0 +1,2837 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_action_type_definition">
+    <sys_hub_action_type_definition action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <action_status/>
+        <action_template/>
+        <active>true</active>
+        <annotation/>
+        <attributes>{labelCacheCleanUpExecuted=true}</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>Builds text inputs from a lost item and its matching found items for AI matching.</description>
+        <flow_priority/>
+        <ih_action>false</ih_action>
+        <internal_name>findback_build_match_inputs</internal_name>
+        <label_cache>[{"name":"{{action.lost_item}}","label":"action➛Lost item","type":"action","ref":"","reference_display":"Lost Item","base_type":"reference","parent_table_name":"","column_name":"","choices":null,"attributes":{"sourceId":"","uiTypeLabel":"Records","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","sourceUiUniqueId":"","sourceType":"","uiType":"records","uiUniqueId":"5a7021d8-0e79-491b-ba97-679e6ce2de6a"}},{"name":"{{step[617e376a-73b7-4ad3-be43-1d279bcb4a3e].__step_status__}}","label":"step➛Script step➛Step Status","type":"step","ref":"","reference_display":"","base_type":"object","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[617e376a-73b7-4ad3-be43-1d279bcb4a3e].lostitem}}","label":"step➛Script step➛lostitem","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"string","uiUniqueId":"1cc7f9ca-0116-429f-82a1-88f733e857b5"}},{"name":"{{step[617e376a-73b7-4ad3-be43-1d279bcb4a3e].founditems}}","label":"step➛Script step➛founditems","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"string","uiUniqueId":"d6b4cb66-6de3-4347-a651-ef9b77e54747"}},{"name":"{{step[617e376a-73b7-4ad3-be43-1d279bcb4a3e].candidate_count}}","label":"step➛Script step➛candidate_count","type":"step","ref":"","reference_display":"","base_type":"integer","parent_table_name":"","column_name":"","choices":null,"attributes":{"uiTypeLabel":"Integer","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"integer","uiUniqueId":"e7efda54-1478-4e03-9a78-404928bc5037"}}]</label_cache>
+        <master_snapshot>9c342b7a7d0513107f44d6d5cf94bc8d</master_snapshot>
+        <master_snapshot_digest/>
+        <name>FindBack Build Match Inputs</name>
+        <natlang/>
+        <outputs/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <state>published</state>
+        <sys_class_name>sys_hub_action_type_definition</sys_class_name>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 05:44:33</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>b4b3033a7d0113107f44d6d5cf94bc2d</sys_id>
+        <sys_mod_count>27</sys_mod_count>
+        <sys_name>FindBack Build Match Inputs</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="FindBack" source="x_snc_findback">69177c3195c913107f448240c9fd199e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_update_name>sys_hub_action_type_definition_b4b3033a7d0113107f44d6d5cf94bc2d</sys_update_name>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-14 11:30:07</sys_updated_on>
+        <system_level>false</system_level>
+        <type/>
+    </sys_hub_action_type_definition>
+    <sys_translated_text action="delete_multiple" query="documentkey=b4b3033a7d0113107f44d6d5cf94bc2d"/>
+    <sys_variable_value action="delete_multiple" query="document_key=b4b3033a7d0113107f44d6d5cf94bc2d"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_type_definition</document>
+        <document_key>b4b3033a7d0113107f44d6d5cf94bc2d</document_key>
+        <order>2</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 05:55:58</sys_created_on>
+        <sys_id>1056437e7d0113107f44d6d5cf94bc98</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 05:55:58</sys_updated_on>
+        <value>0</value>
+        <variable display_value="Don't Treat as Error">9c56437e7d0113107f44d6d5cf94bc7a</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_type_definition</document>
+        <document_key>b4b3033a7d0113107f44d6d5cf94bc2d</document_key>
+        <order>3</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 06:10:58</sys_created_on>
+        <sys_id>ffb903367d4113107f44d6d5cf94bcdb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 06:10:58</sys_updated_on>
+        <value/>
+        <variable display_value="Candidate Count">3fb903367d4113107f44d6d5cf94bcc5</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_type_definition</document>
+        <document_key>b4b3033a7d0113107f44d6d5cf94bc2d</document_key>
+        <order>1</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 05:55:59</sys_created_on>
+        <sys_id>d856437e7d0113107f44d6d5cf94bc98</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-14 11:29:25</sys_updated_on>
+        <value>{"version":"1.0","complexObjectSchema":{"FlowDesigner:FDACTIONSTATUS":{"code":"Integer","code.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Integer\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"integer\",\"default_value\":\"\",\"label\":\"Code\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"40\"}"},"message":"String","message.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"default_value\":\"\",\"label\":\"Message\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"4000\"}"}},"FlowDesigner:FDACTIONSTATUS.$type_facets":{"SimpleMapFacet":"{\"default_value\":\"\",\"label\":\"Action Status\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"uiUniqueId\":\"794bc342-9c9d-444b-a3f2-dd4b6a5a0173\",\"uiTypeLabel\":\"Object\",\"co_type_name\":\"FDACTIONSTATUS\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"hint\":null,\"uiType\":\"object\",\"order\":\"1\",\"max_length\":\"65000\"}"}},"serializationFormat":"JSON","complexObject":{"code":{"$cv":{"$c":"java.lang.String","$v":""}},"message":{"$cv":{"$c":"java.lang.String","$v":""}}}}</value>
+        <variable display_value="Action Status">8056437e7d0113107f44d6d5cf94bc72</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=b4b3033a7d0113107f44d6d5cf94bc2d"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>candidate_count</field>
+        <id>b4b3033a7d0113107f44d6d5cf94bc2d</id>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 06:10:58</sys_created_on>
+        <sys_id>3fb903367d4113107f44d6d5cf94bcdb</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 08:03:57</sys_updated_on>
+        <table>var__m_sys_hub_action_output_b4b3033a7d0113107f44d6d5cf94bc2d</table>
+        <value>{{step[617e376a-73b7-4ad3-be43-1d279bcb4a3e].candidate_count}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>founditems</field>
+        <id>b4b3033a7d0113107f44d6d5cf94bc2d</id>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 08:03:57</sys_created_on>
+        <sys_id>b293a73a7d0513107f44d6d5cf94bc40</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 08:03:57</sys_updated_on>
+        <table>var__m_sys_hub_action_output_b4b3033a7d0113107f44d6d5cf94bc2d</table>
+        <value>{{step[617e376a-73b7-4ad3-be43-1d279bcb4a3e].founditems}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>lostitem</field>
+        <id>b4b3033a7d0113107f44d6d5cf94bc2d</id>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 08:03:57</sys_created_on>
+        <sys_id>3a93a73a7d0513107f44d6d5cf94bc3f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 08:03:57</sys_updated_on>
+        <table>var__m_sys_hub_action_output_b4b3033a7d0113107f44d6d5cf94bc2d</table>
+        <value>{{step[617e376a-73b7-4ad3-be43-1d279bcb4a3e].lostitem}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>__action_status__</field>
+        <id>b4b3033a7d0113107f44d6d5cf94bc2d</id>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 05:55:58</sys_created_on>
+        <sys_id>5c56437e7d0113107f44d6d5cf94bc97</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 05:55:58</sys_updated_on>
+        <table>var__m_sys_hub_action_output_b4b3033a7d0113107f44d6d5cf94bc2d</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>__dont_treat_as_error__</field>
+        <id>b4b3033a7d0113107f44d6d5cf94bc2d</id>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 05:55:58</sys_created_on>
+        <sys_id>1056437e7d0113107f44d6d5cf94bc97</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 05:55:58</sys_updated_on>
+        <table>var__m_sys_hub_action_output_b4b3033a7d0113107f44d6d5cf94bc2d</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_hub_step_instance action="delete_multiple" query="action=b4b3033a7d0113107f44d6d5cf94bc2d^sys_idNOT INcfc847b27d4113107f44d6d5cf94bc41"/>
+    <sys_hub_step_instance action="INSERT_OR_UPDATE">
+        <action display_value="FindBack Build Match Inputs">b4b3033a7d0113107f44d6d5cf94bc2d</action>
+        <cid>617e376a-73b7-4ad3-be43-1d279bcb4a3e</cid>
+        <error_handling_type>1</error_handling_type>
+        <extended_inputs/>
+        <extended_inputs/>
+        <extended_outputs/>
+        <icon/>
+        <inputs/>
+        <label>Script step</label>
+        <order>1</order>
+        <outputs/>
+        <section/>
+        <step_type display_value="Script">106afb6647032200b4fad7527c9a71e7</step_type>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 06:06:49</sys_created_on>
+        <sys_id>cfc847b27d4113107f44d6d5cf94bc41</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-14 11:29:24</sys_updated_on>
+    </sys_hub_step_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=cfc847b27d4113107f44d6d5cf94bc41"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>cfc847b27d4113107f44d6d5cf94bc41</document_key>
+        <order>400</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 06:06:49</sys_created_on>
+        <sys_id>0fc847b27d4113107f44d6d5cf94bc56</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 06:06:49</sys_updated_on>
+        <value>35aa573fd7802200bdbaee5b5e610375</value>
+        <variable display_value="MID Application">f5e56d79b3101300176b051a16a8dce4</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>cfc847b27d4113107f44d6d5cf94bc41</document_key>
+        <order>600</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 06:06:49</sys_created_on>
+        <sys_id>43c847b27d4113107f44d6d5cf94bc57</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-14 11:29:24</sys_updated_on>
+        <value>(function execute(inputs, outputs) {&#13;
+    var lost = inputs.lost_item;&#13;
+&#13;
+    function clean(s) {&#13;
+        return (s || '').toString().replace(/\\/g, '/').replace(/"/g, "'").replace(/[\r\n\t]+/g, ' ');&#13;
+    }&#13;
+    function val(gr, field) {&#13;
+        var v = gr.getDisplayValue(field);&#13;
+        return v ? clean(v) : '(not stated)';&#13;
+    }&#13;
+    function loc(gr) {&#13;
+        if (gr.location.nil()) return '(not stated)';&#13;
+        return clean(gr.location.getDisplayValue() + ' (group ' + gr.location.location_group + ')');&#13;
+    }&#13;
+&#13;
+    outputs.lostitem = lost.getValue('number') +&#13;
+        ' – Category: ' + val(lost, 'category') +&#13;
+        ' – Brand: ' + val(lost, 'brand') +&#13;
+        ' – Colour: ' + val(lost, 'colour') +&#13;
+        ' – Last seen: ' + loc(lost) +&#13;
+        ' – Last seen at: ' + val(lost, 'last_seen_at') +&#13;
+        ' – Description: ' + val(lost, 'description');&#13;
+&#13;
+    var lines = [];&#13;
+    var fi = new GlideRecord('x_snc_findback_found_item');&#13;
+    fi.addQuery('category', lost.getValue('category'));&#13;
+    fi.orderByDesc('found_at');&#13;
+    fi.setLimit(20);&#13;
+    fi.query();&#13;
+    while (fi.next()) {&#13;
+        var st = fi.getDisplayValue('state');&#13;
+        if (st != 'In Storage' &amp;&amp; st != 'Matched') continue;&#13;
+        lines.push(fi.getValue('number') +&#13;
+            ' – Category: ' + val(fi, 'category') +&#13;
+            ' – Brand: ' + val(fi, 'brand') +&#13;
+            ' – Colour: ' + val(fi, 'colour') +&#13;
+            ' – Found at: ' + loc(fi) +&#13;
+            ' – Found time: ' + val(fi, 'found_at') +&#13;
+            ' – Description: ' + val(fi, 'description'));&#13;
+    }&#13;
+    outputs.founditems = lines.join('\\n');&#13;
+    outputs.candidate_count = lines.length;&#13;
+})(inputs, outputs);</value>
+        <variable display_value="Script">71aa7f6647032200b4fad7527c9a719b</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=cfc847b27d4113107f44d6d5cf94bc41"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>application</field>
+        <id>cfc847b27d4113107f44d6d5cf94bc41</id>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 06:06:49</sys_created_on>
+        <sys_id>c3c847b27d4113107f44d6d5cf94bc56</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 06:06:49</sys_updated_on>
+        <table>var__m_sys_flow_step_definition_input_106afb6647032200b4fad7527c9a71e7</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>lost_item</field>
+        <id>cfc847b27d4113107f44d6d5cf94bc41</id>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 06:06:50</sys_created_on>
+        <sys_id>13c847b27d4113107f44d6d5cf94bc58</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 06:06:50</sys_updated_on>
+        <table>var__m_sys_hub_step_ext_input_cfc847b27d4113107f44d6d5cf94bc41</table>
+        <value>{{action.lost_item}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>script</field>
+        <id>cfc847b27d4113107f44d6d5cf94bc41</id>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 06:06:49</sys_created_on>
+        <sys_id>4bc847b27d4113107f44d6d5cf94bc56</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 06:06:49</sys_updated_on>
+        <table>var__m_sys_flow_step_definition_input_106afb6647032200b4fad7527c9a71e7</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_step_ext_output_cfc847b27d4113107f44d6d5cf94bc41^id=cfc847b27d4113107f44d6d5cf94bc41"/>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_flow_step_definition_input_106afb6647032200b4fad7527c9a71e7^id=cfc847b27d4113107f44d6d5cf94bc41"/>
+    <sys_translated_text action="delete_multiple" query="documentkey=cfc847b27d4113107f44d6d5cf94bc41"/>
+    <sys_hub_step_ext_input action="delete_multiple" query="model=cfc847b27d4113107f44d6d5cf94bc41^sys_idNOT IN6663233a7d0513107f44d6d5cf94bc1a"/>
+    <sys_hub_step_ext_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>lost_item</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label/>
+        <mandatory>true</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Script step">cfc847b27d4113107f44d6d5cf94bc41</model>
+        <model_id>cfc847b27d4113107f44d6d5cf94bc41</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_input_cfc847b27d4113107f44d6d5cf94bc41</name>
+        <next_element/>
+        <order>0</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_input</sys_class_name>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 08:03:06</sys_created_on>
+        <sys_id>6663233a7d0513107f44d6d5cf94bc1a</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 08:03:56</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_input>
+    <sys_hub_step_ext_output action="delete_multiple" query="model=cfc847b27d4113107f44d6d5cf94bc41^sys_idNOT IN6a63233a7d0513107f44d6d5cf94bc3e,a263233a7d0513107f44d6d5cf94bc38,ea63233a7d0513107f44d6d5cf94bc43"/>
+    <sys_hub_step_ext_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=d6b4cb66-6de3-4347-a651-ef9b77e54747</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>founditems</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>founditems</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Script step">cfc847b27d4113107f44d6d5cf94bc41</model>
+        <model_id>cfc847b27d4113107f44d6d5cf94bc41</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_output_cfc847b27d4113107f44d6d5cf94bc41</name>
+        <next_element/>
+        <order>2</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_output</sys_class_name>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 08:03:06</sys_created_on>
+        <sys_id>6a63233a7d0513107f44d6d5cf94bc3e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 08:03:06</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_output>
+    <sys_hub_step_ext_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=1cc7f9ca-0116-429f-82a1-88f733e857b5</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>lostitem</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>lostitem</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Script step">cfc847b27d4113107f44d6d5cf94bc41</model>
+        <model_id>cfc847b27d4113107f44d6d5cf94bc41</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_output_cfc847b27d4113107f44d6d5cf94bc41</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_output</sys_class_name>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 08:03:06</sys_created_on>
+        <sys_id>a263233a7d0513107f44d6d5cf94bc38</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 08:03:06</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_output>
+    <sys_hub_step_ext_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=integer,uiTypeLabel=Integer,uiUniqueId=e7efda54-1478-4e03-9a78-404928bc5037</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>candidate_count</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Integer">integer</internal_type>
+        <label>candidate_count</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="Script step">cfc847b27d4113107f44d6d5cf94bc41</model>
+        <model_id>cfc847b27d4113107f44d6d5cf94bc41</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_output_cfc847b27d4113107f44d6d5cf94bc41</name>
+        <next_element/>
+        <order>3</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_output</sys_class_name>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 08:03:06</sys_created_on>
+        <sys_id>ea63233a7d0513107f44d6d5cf94bc43</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 08:03:06</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_output>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=cfc847b27d4113107f44d6d5cf94bc41"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>candidate_count</element>
+        <help/>
+        <hint/>
+        <label>candidate_count</label>
+        <language>en</language>
+        <name>var__m_sys_hub_step_ext_output_cfc847b27d4113107f44d6d5cf94bc41</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 08:03:06</sys_created_on>
+        <sys_id>2a63233a7d0513107f44d6d5cf94bc53</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="FindBack" source="x_snc_findback">69177c3195c913107f448240c9fd199e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 08:03:06</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>lostitem</element>
+        <help/>
+        <hint/>
+        <label>lostitem</label>
+        <language>en</language>
+        <name>var__m_sys_hub_step_ext_output_cfc847b27d4113107f44d6d5cf94bc41</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 08:03:06</sys_created_on>
+        <sys_id>6e63233a7d0513107f44d6d5cf94bc3c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="FindBack" source="x_snc_findback">69177c3195c913107f448240c9fd199e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 08:03:06</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>founditems</element>
+        <help/>
+        <hint/>
+        <label>founditems</label>
+        <language>en</language>
+        <name>var__m_sys_hub_step_ext_output_cfc847b27d4113107f44d6d5cf94bc41</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 08:03:06</sys_created_on>
+        <sys_id>ee63233a7d0513107f44d6d5cf94bc41</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="FindBack" source="x_snc_findback">69177c3195c913107f448240c9fd199e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 08:03:06</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_hub_action_input action="delete_multiple" query="model=b4b3033a7d0113107f44d6d5cf94bc2d^sys_idNOT INced063727d0513107f44d6d5cf94bc67"/>
+    <sys_hub_action_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=reference,uiTypeLabel=Reference,uiUniqueId=5a7021d8-0e79-491b-ba97-679e6ce2de6a</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table>x_snc_findback_lost_item</choice_table>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>lost_item</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Reference">reference</internal_type>
+        <label>Lost item</label>
+        <mandatory>true</mandatory>
+        <max_length>32</max_length>
+        <model display_value="FindBack Build Match Inputs">b4b3033a7d0113107f44d6d5cf94bc2d</model>
+        <model_id>b4b3033a7d0113107f44d6d5cf94bc2d</model_id>
+        <model_table>sys_hub_action_type_definition</model_table>
+        <name>var__m_sys_hub_action_input_b4b3033a7d0113107f44d6d5cf94bc2d</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference display_value="" name="x_snc_findback_lost_item">x_snc_findback_lost_item</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_input</sys_class_name>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 07:51:52</sys_created_on>
+        <sys_id>ced063727d0513107f44d6d5cf94bc67</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 07:51:52</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=ced063727d0513107f44d6d5cf94bc67"/>
+    <sys_hub_action_output action="delete_multiple" query="model=b4b3033a7d0113107f44d6d5cf94bc2d^sys_idNOT IN36790bf27d4113107f44d6d5cf94bcc2,3fb903367d4113107f44d6d5cf94bcc5,8056437e7d0113107f44d6d5cf94bc72,9c56437e7d0113107f44d6d5cf94bc7a,d7c847b27d4113107f44d6d5cf94bc67"/>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=string,uiTypeLabel=String,uiUniqueId=f9147901-38f8-4deb-b52d-09935cfbc23a</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>founditems</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Found Items Text</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="FindBack Build Match Inputs">b4b3033a7d0113107f44d6d5cf94bc2d</model>
+        <model_id>b4b3033a7d0113107f44d6d5cf94bc2d</model_id>
+        <model_table>sys_hub_action_type_definition</model_table>
+        <name>var__m_sys_hub_action_output_b4b3033a7d0113107f44d6d5cf94bc2d</name>
+        <next_element/>
+        <order>2</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 06:09:48</sys_created_on>
+        <sys_id>36790bf27d4113107f44d6d5cf94bcc2</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 08:03:57</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=36790bf27d4113107f44d6d5cf94bcc2"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=36790bf27d4113107f44d6d5cf94bcc2^sys_idNOT IN9869d3f27dc113107f44d6d5cf94bca1"/>
+    <sys_hub_input_scripts action="INSERT_OR_UPDATE">
+        <active>false</active>
+        <input_name>founditems</input_name>
+        <instance>36790bf27d4113107f44d6d5cf94bcc2</instance>
+        <referenced_table>sys_hub_action_output</referenced_table>
+        <script>{"founditems":{"scriptActive":false,"script":"return fd_data._1__script_step.founditems;"}}</script>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 07:19:15</sys_created_on>
+        <sys_id>9869d3f27dc113107f44d6d5cf94bca1</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 08:03:07</sys_updated_on>
+    </sys_hub_input_scripts>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=integer,uiTypeLabel=Integer,uiUniqueId=dc252f04-f590-4959-833c-e191178cb859</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>candidate_count</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="Integer">integer</internal_type>
+        <label>Candidate Count</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="FindBack Build Match Inputs">b4b3033a7d0113107f44d6d5cf94bc2d</model>
+        <model_id>b4b3033a7d0113107f44d6d5cf94bc2d</model_id>
+        <model_table>sys_hub_action_type_definition</model_table>
+        <name>var__m_sys_hub_action_output_b4b3033a7d0113107f44d6d5cf94bc2d</name>
+        <next_element/>
+        <order>3</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 06:10:58</sys_created_on>
+        <sys_id>3fb903367d4113107f44d6d5cf94bcc5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 06:10:58</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=3fb903367d4113107f44d6d5cf94bcc5"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=3fb903367d4113107f44d6d5cf94bcc5^sys_idNOT INdc69d3f27dc113107f44d6d5cf94bca1"/>
+    <sys_hub_input_scripts action="INSERT_OR_UPDATE">
+        <active>false</active>
+        <input_name>candidate_count</input_name>
+        <instance>3fb903367d4113107f44d6d5cf94bcc5</instance>
+        <referenced_table>sys_hub_action_output</referenced_table>
+        <script>{"candidate_count":{"scriptActive":false,"script":"return fd_data._1__script_step.candidate_count;"}}</script>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 07:19:15</sys_created_on>
+        <sys_id>dc69d3f27dc113107f44d6d5cf94bca1</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 08:03:07</sys_updated_on>
+    </sys_hub_input_scripts>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>action_error_output=true,co_type_name=FDACTIONSTATUS,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=object,uiTypeLabel=Object,uiUniqueId=2e617680-c9b7-406f-9de1-7a16f9aad6ec</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>__action_status__</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Action Status</label>
+        <mandatory>false</mandatory>
+        <max_length>65000</max_length>
+        <model display_value="FindBack Build Match Inputs">b4b3033a7d0113107f44d6d5cf94bc2d</model>
+        <model_id>b4b3033a7d0113107f44d6d5cf94bc2d</model_id>
+        <model_table>sys_hub_action_type_definition</model_table>
+        <name>var__m_sys_hub_action_output_b4b3033a7d0113107f44d6d5cf94bc2d</name>
+        <next_element/>
+        <order>4</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 05:55:58</sys_created_on>
+        <sys_id>8056437e7d0113107f44d6d5cf94bc72</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 06:10:58</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=8056437e7d0113107f44d6d5cf94bc72"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=8056437e7d0113107f44d6d5cf94bc72"/>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>action_error_output=true,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=boolean,uiTypeLabel=True/False,uiUniqueId=f62e68e2-fe6d-4f34-a56a-09b446e8f536,visible_in_ui=false</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value>true</default_value>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>__dont_treat_as_error__</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="">boolean</internal_type>
+        <label>Don't Treat as Error</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="FindBack Build Match Inputs">b4b3033a7d0113107f44d6d5cf94bc2d</model>
+        <model_id>b4b3033a7d0113107f44d6d5cf94bc2d</model_id>
+        <model_table>sys_hub_action_type_definition</model_table>
+        <name>var__m_sys_hub_action_output_b4b3033a7d0113107f44d6d5cf94bc2d</name>
+        <next_element/>
+        <order>5</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 05:55:58</sys_created_on>
+        <sys_id>9c56437e7d0113107f44d6d5cf94bc7a</sys_id>
+        <sys_mod_count>35</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-14 11:30:04</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=9c56437e7d0113107f44d6d5cf94bc7a"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=9c56437e7d0113107f44d6d5cf94bc7a"/>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=string,uiTypeLabel=String,uiUniqueId=7d0ca12f-a286-4478-abd7-04ac13e62835</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>lostitem</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Lost Item</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="FindBack Build Match Inputs">b4b3033a7d0113107f44d6d5cf94bc2d</model>
+        <model_id>b4b3033a7d0113107f44d6d5cf94bc2d</model_id>
+        <model_table>sys_hub_action_type_definition</model_table>
+        <name>var__m_sys_hub_action_output_b4b3033a7d0113107f44d6d5cf94bc2d</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 06:06:50</sys_created_on>
+        <sys_id>d7c847b27d4113107f44d6d5cf94bc67</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 07:19:15</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=d7c847b27d4113107f44d6d5cf94bc67"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=d7c847b27d4113107f44d6d5cf94bc67^sys_idNOT IN9869d3f27dc113107f44d6d5cf94bca0"/>
+    <sys_hub_input_scripts action="INSERT_OR_UPDATE">
+        <active>false</active>
+        <input_name>lostitem</input_name>
+        <instance>d7c847b27d4113107f44d6d5cf94bc67</instance>
+        <referenced_table>sys_hub_action_output</referenced_table>
+        <script>{"lostitem":{"scriptActive":false,"script":"return fd_data._1__script_step.lostitem;"}}</script>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 07:19:15</sys_created_on>
+        <sys_id>9869d3f27dc113107f44d6d5cf94bca0</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 08:03:07</sys_updated_on>
+    </sys_hub_input_scripts>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=b4b3033a7d0113107f44d6d5cf94bc2d"/>
+    <sys_hub_action_status_metadata action="delete_multiple" query="action_type_id=b4b3033a7d0113107f44d6d5cf94bc2d^sys_idNOT IN5856437e7d0113107f44d6d5cf94bc9a"/>
+    <sys_hub_action_status_metadata action="INSERT_OR_UPDATE">
+        <action_type_id display_value="FindBack Build Match Inputs">b4b3033a7d0113107f44d6d5cf94bc2d</action_type_id>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 05:55:59</sys_created_on>
+        <sys_id>5856437e7d0113107f44d6d5cf94bc9a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 05:55:59</sys_updated_on>
+    </sys_hub_action_status_metadata>
+    <sys_hub_status_condition action="delete_multiple" query="action_status_metadata_id=5856437e7d0113107f44d6d5cf94bc9a"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>lost_item</element>
+        <help/>
+        <hint/>
+        <label>Lost item</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_input_b4b3033a7d0113107f44d6d5cf94bc2d</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 07:51:53</sys_created_on>
+        <sys_id>cad063727d0513107f44d6d5cf94bc6c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="FindBack" source="x_snc_findback">69177c3195c913107f448240c9fd199e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 07:51:53</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_action_input_b4b3033a7d0113107f44d6d5cf94bc2d"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>__dont_treat_as_error__</element>
+        <help/>
+        <hint/>
+        <label>Don't Treat as Error</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_b4b3033a7d0113107f44d6d5cf94bc2d</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 05:55:58</sys_created_on>
+        <sys_id>9856437e7d0113107f44d6d5cf94bc90</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="FindBack" source="x_snc_findback">69177c3195c913107f448240c9fd199e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 05:55:58</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>__action_status__</element>
+        <help/>
+        <hint/>
+        <label>Action Status</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_b4b3033a7d0113107f44d6d5cf94bc2d</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 05:55:58</sys_created_on>
+        <sys_id>9c56437e7d0113107f44d6d5cf94bc78</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="FindBack" source="x_snc_findback">69177c3195c913107f448240c9fd199e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 05:55:58</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>lostitem</element>
+        <help/>
+        <hint/>
+        <label>Lost Item</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_b4b3033a7d0113107f44d6d5cf94bc2d</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 06:06:50</sys_created_on>
+        <sys_id>dfc847b27d4113107f44d6d5cf94bc6c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="FindBack" source="x_snc_findback">69177c3195c913107f448240c9fd199e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 06:06:50</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>founditems</element>
+        <help/>
+        <hint/>
+        <label>Found Items Text</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_b4b3033a7d0113107f44d6d5cf94bc2d</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 06:09:48</sys_created_on>
+        <sys_id>f2790bf27d4113107f44d6d5cf94bcc7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="FindBack" source="x_snc_findback">69177c3195c913107f448240c9fd199e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 06:09:48</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>candidate_count</element>
+        <help/>
+        <hint/>
+        <label>Candidate Count</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_b4b3033a7d0113107f44d6d5cf94bc2d</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 06:10:58</sys_created_on>
+        <sys_id>f7b903367d4113107f44d6d5cf94bcca</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="FindBack" source="x_snc_findback">69177c3195c913107f448240c9fd199e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 06:10:58</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_action_output_b4b3033a7d0113107f44d6d5cf94bc2d"/>
+    <sys_hub_action_plan action="delete_multiple" query="action_id=b4b3033a7d0113107f44d6d5cf94bc2d^sys_idNOT IN30346b7a7d0513107f44d6d5cf94bc3a"/>
+    <sys_hub_action_plan action="INSERT_OR_UPDATE">
+        <action_id display_value="FindBack Build Match Inputs">b4b3033a7d0113107f44d6d5cf94bc2d</action_id>
+        <plan>{"@class":"com.snc.process_flow.engine.serialization.plan_data.ChunkingPlanData","chunk_data":{"table":"sys_hub_action_plan","id":"30346b7a7d0513107f44d6d5cf94bc3a","name":"plan","plan_signature":null},"plan_data":"CHUNKING_PLAN"}</plan>
+        <snapshot>506c919b2c4153107f44e5b237b89184</snapshot>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 08:06:32</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>30346b7a7d0513107f44d6d5cf94bc3a</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-14 11:30:07</sys_updated_on>
+    </sys_hub_action_plan>
+    <sys_hub_action_type_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <action_status/>
+        <action_template/>
+        <annotation/>
+        <attributes>{labelCacheCleanUpExecuted=true}</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>Builds text inputs from a lost item and its matching found items for AI matching.</description>
+        <flow_priority/>
+        <internal_name>findback_build_match_inputs</internal_name>
+        <label_cache>[{"name":"{{action.lost_item}}","label":"action➛Lost item","type":"action","ref":"","reference_display":"Lost Item","base_type":"reference","parent_table_name":"","column_name":"","choices":null,"attributes":{"sourceId":"","uiTypeLabel":"Records","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","sourceUiUniqueId":"","sourceType":"","uiType":"records","uiUniqueId":"5a7021d8-0e79-491b-ba97-679e6ce2de6a"}},{"name":"{{step[617e376a-73b7-4ad3-be43-1d279bcb4a3e].__step_status__}}","label":"step➛Script step➛Step Status","type":"step","ref":"","reference_display":"","base_type":"object","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[617e376a-73b7-4ad3-be43-1d279bcb4a3e].lostitem}}","label":"step➛Script step➛lostitem","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"string","uiUniqueId":"1cc7f9ca-0116-429f-82a1-88f733e857b5"}},{"name":"{{step[617e376a-73b7-4ad3-be43-1d279bcb4a3e].founditems}}","label":"step➛Script step➛founditems","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"string","uiUniqueId":"d6b4cb66-6de3-4347-a651-ef9b77e54747"}},{"name":"{{step[617e376a-73b7-4ad3-be43-1d279bcb4a3e].candidate_count}}","label":"step➛Script step➛candidate_count","type":"step","ref":"","reference_display":"","base_type":"integer","parent_table_name":"","column_name":"","choices":null,"attributes":{"uiTypeLabel":"Integer","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"integer","uiUniqueId":"e7efda54-1478-4e03-9a78-404928bc5037"}}]</label_cache>
+        <master>true</master>
+        <name>FindBack Build Match Inputs</name>
+        <natlang/>
+        <outputs/>
+        <outputs/>
+        <parent_action display_value="FindBack Build Match Inputs">b4b3033a7d0113107f44d6d5cf94bc2d</parent_action>
+        <sys_class_name>sys_hub_action_type_snapshot</sys_class_name>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 08:06:31</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>9c342b7a7d0513107f44d6d5cf94bc8d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 08:06:31</sys_updated_on>
+        <system_level>false</system_level>
+        <type/>
+    </sys_hub_action_type_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=9c342b7a7d0513107f44d6d5cf94bc8d"/>
+    <sys_variable_value action="delete_multiple" query="document_key=9c342b7a7d0513107f44d6d5cf94bc8d"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_type_snapshot</document>
+        <document_key>9c342b7a7d0513107f44d6d5cf94bc8d</document_key>
+        <order>3</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 08:06:32</sys_created_on>
+        <sys_id>34346b7a7d0513107f44d6d5cf94bc32</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 08:06:32</sys_updated_on>
+        <value/>
+        <variable display_value="Candidate Count">ec342b7a7d0513107f44d6d5cf94bcfd</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_type_snapshot</document>
+        <document_key>9c342b7a7d0513107f44d6d5cf94bc8d</document_key>
+        <order>5</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 08:06:32</sys_created_on>
+        <sys_id>78346b7a7d0513107f44d6d5cf94bc32</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 08:06:32</sys_updated_on>
+        <value>0</value>
+        <variable display_value="Don't Treat as Error">24346b7a7d0513107f44d6d5cf94bc09</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_type_snapshot</document>
+        <document_key>9c342b7a7d0513107f44d6d5cf94bc8d</document_key>
+        <order>4</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 08:06:32</sys_created_on>
+        <sys_id>7c346b7a7d0513107f44d6d5cf94bc32</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-14 11:30:06</sys_updated_on>
+        <value>{"version":"1.0","complexObjectSchema":{"FlowDesigner:FDACTIONSTATUS":{"code":"Integer","code.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Integer\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"integer\",\"default_value\":\"\",\"label\":\"Code\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"40\"}"},"message":"String","message.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"default_value\":\"\",\"label\":\"Message\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"4000\"}"}},"FlowDesigner:FDACTIONSTATUS.$type_facets":{"SimpleMapFacet":"{\"default_value\":\"\",\"label\":\"Action Status\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"uiUniqueId\":\"794bc342-9c9d-444b-a3f2-dd4b6a5a0173\",\"uiTypeLabel\":\"Object\",\"co_type_name\":\"FDACTIONSTATUS\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"hint\":null,\"uiType\":\"object\",\"order\":\"1\",\"max_length\":\"65000\"}"}},"serializationFormat":"JSON","complexObject":{"code":{"$cv":{"$c":"java.lang.String","$v":""}},"message":{"$cv":{"$c":"java.lang.String","$v":""}}}}</value>
+        <variable display_value="Action Status">28346b7a7d0513107f44d6d5cf94bc03</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=9c342b7a7d0513107f44d6d5cf94bc8d"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>candidate_count</field>
+        <id>9c342b7a7d0513107f44d6d5cf94bc8d</id>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 08:06:32</sys_created_on>
+        <sys_id>7c346b7a7d0513107f44d6d5cf94bc30</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 08:06:32</sys_updated_on>
+        <table>var__m_sys_hub_action_output_9c342b7a7d0513107f44d6d5cf94bc8d</table>
+        <value>{{step[617e376a-73b7-4ad3-be43-1d279bcb4a3e].candidate_count}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>founditems</field>
+        <id>9c342b7a7d0513107f44d6d5cf94bc8d</id>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 08:06:32</sys_created_on>
+        <sys_id>3c346b7a7d0513107f44d6d5cf94bc31</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 08:06:32</sys_updated_on>
+        <table>var__m_sys_hub_action_output_9c342b7a7d0513107f44d6d5cf94bc8d</table>
+        <value>{{step[617e376a-73b7-4ad3-be43-1d279bcb4a3e].founditems}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>lostitem</field>
+        <id>9c342b7a7d0513107f44d6d5cf94bc8d</id>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 08:06:32</sys_created_on>
+        <sys_id>b0346b7a7d0513107f44d6d5cf94bc31</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 08:06:32</sys_updated_on>
+        <table>var__m_sys_hub_action_output_9c342b7a7d0513107f44d6d5cf94bc8d</table>
+        <value>{{step[617e376a-73b7-4ad3-be43-1d279bcb4a3e].lostitem}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>__action_status__</field>
+        <id>9c342b7a7d0513107f44d6d5cf94bc8d</id>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 08:06:32</sys_created_on>
+        <sys_id>70346b7a7d0513107f44d6d5cf94bc32</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 08:06:32</sys_updated_on>
+        <table>var__m_sys_hub_action_output_9c342b7a7d0513107f44d6d5cf94bc8d</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>__dont_treat_as_error__</field>
+        <id>9c342b7a7d0513107f44d6d5cf94bc8d</id>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 08:06:32</sys_created_on>
+        <sys_id>f4346b7a7d0513107f44d6d5cf94bc31</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 08:06:32</sys_updated_on>
+        <table>var__m_sys_hub_action_output_9c342b7a7d0513107f44d6d5cf94bc8d</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_hub_step_instance action="delete_multiple" query="action=9c342b7a7d0513107f44d6d5cf94bc8d^sys_idNOT IN20342b7a7d0513107f44d6d5cf94bcb7"/>
+    <sys_hub_step_instance action="INSERT_OR_UPDATE">
+        <action display_value="FindBack Build Match Inputs">9c342b7a7d0513107f44d6d5cf94bc8d</action>
+        <cid>617e376a-73b7-4ad3-be43-1d279bcb4a3e</cid>
+        <error_handling_type>1</error_handling_type>
+        <extended_inputs/>
+        <extended_inputs/>
+        <extended_outputs/>
+        <icon/>
+        <inputs/>
+        <label>Script step</label>
+        <order>1</order>
+        <outputs/>
+        <section/>
+        <step_type display_value="Script">106afb6647032200b4fad7527c9a71e7</step_type>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 08:06:31</sys_created_on>
+        <sys_id>20342b7a7d0513107f44d6d5cf94bcb7</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-14 11:30:05</sys_updated_on>
+    </sys_hub_step_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=20342b7a7d0513107f44d6d5cf94bcb7"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>20342b7a7d0513107f44d6d5cf94bcb7</document_key>
+        <order>400</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 08:06:31</sys_created_on>
+        <sys_id>20342b7a7d0513107f44d6d5cf94bcee</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 08:06:31</sys_updated_on>
+        <value>35aa573fd7802200bdbaee5b5e610375</value>
+        <variable display_value="MID Application">f5e56d79b3101300176b051a16a8dce4</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>20342b7a7d0513107f44d6d5cf94bcb7</document_key>
+        <order>600</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 08:06:31</sys_created_on>
+        <sys_id>64342b7a7d0513107f44d6d5cf94bcee</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-14 11:30:05</sys_updated_on>
+        <value>(function execute(inputs, outputs) {&#13;
+    var lost = inputs.lost_item;&#13;
+&#13;
+    function clean(s) {&#13;
+        return (s || '').toString().replace(/\\/g, '/').replace(/"/g, "'").replace(/[\r\n\t]+/g, ' ');&#13;
+    }&#13;
+    function val(gr, field) {&#13;
+        var v = gr.getDisplayValue(field);&#13;
+        return v ? clean(v) : '(not stated)';&#13;
+    }&#13;
+    function loc(gr) {&#13;
+        if (gr.location.nil()) return '(not stated)';&#13;
+        return clean(gr.location.getDisplayValue() + ' (group ' + gr.location.location_group + ')');&#13;
+    }&#13;
+&#13;
+    outputs.lostitem = lost.getValue('number') +&#13;
+        ' – Category: ' + val(lost, 'category') +&#13;
+        ' – Brand: ' + val(lost, 'brand') +&#13;
+        ' – Colour: ' + val(lost, 'colour') +&#13;
+        ' – Last seen: ' + loc(lost) +&#13;
+        ' – Last seen at: ' + val(lost, 'last_seen_at') +&#13;
+        ' – Description: ' + val(lost, 'description');&#13;
+&#13;
+    var lines = [];&#13;
+    var fi = new GlideRecord('x_snc_findback_found_item');&#13;
+    fi.addQuery('category', lost.getValue('category'));&#13;
+    fi.orderByDesc('found_at');&#13;
+    fi.setLimit(20);&#13;
+    fi.query();&#13;
+    while (fi.next()) {&#13;
+        var st = fi.getDisplayValue('state');&#13;
+        if (st != 'In Storage' &amp;&amp; st != 'Matched') continue;&#13;
+        lines.push(fi.getValue('number') +&#13;
+            ' – Category: ' + val(fi, 'category') +&#13;
+            ' – Brand: ' + val(fi, 'brand') +&#13;
+            ' – Colour: ' + val(fi, 'colour') +&#13;
+            ' – Found at: ' + loc(fi) +&#13;
+            ' – Found time: ' + val(fi, 'found_at') +&#13;
+            ' – Description: ' + val(fi, 'description'));&#13;
+    }&#13;
+    outputs.founditems = lines.join('\\n');&#13;
+    outputs.candidate_count = lines.length;&#13;
+})(inputs, outputs);</value>
+        <variable display_value="Script">71aa7f6647032200b4fad7527c9a719b</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=20342b7a7d0513107f44d6d5cf94bcb7"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>application</field>
+        <id>20342b7a7d0513107f44d6d5cf94bcb7</id>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 08:06:31</sys_created_on>
+        <sys_id>68342b7a7d0513107f44d6d5cf94bced</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 08:06:31</sys_updated_on>
+        <table>var__m_sys_flow_step_definition_input_106afb6647032200b4fad7527c9a71e7</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>lost_item</field>
+        <id>20342b7a7d0513107f44d6d5cf94bcb7</id>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 08:06:31</sys_created_on>
+        <sys_id>a4342b7a7d0513107f44d6d5cf94bcef</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 08:06:31</sys_updated_on>
+        <table>var__m_sys_hub_step_ext_input_20342b7a7d0513107f44d6d5cf94bcb7</table>
+        <value>{{action.lost_item}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>script</field>
+        <id>20342b7a7d0513107f44d6d5cf94bcb7</id>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 08:06:31</sys_created_on>
+        <sys_id>6c342b7a7d0513107f44d6d5cf94bced</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 08:06:31</sys_updated_on>
+        <table>var__m_sys_flow_step_definition_input_106afb6647032200b4fad7527c9a71e7</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_step_ext_output_20342b7a7d0513107f44d6d5cf94bcb7^id=20342b7a7d0513107f44d6d5cf94bcb7"/>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_flow_step_definition_input_106afb6647032200b4fad7527c9a71e7^id=20342b7a7d0513107f44d6d5cf94bcb7"/>
+    <sys_translated_text action="delete_multiple" query="documentkey=20342b7a7d0513107f44d6d5cf94bcb7"/>
+    <sys_hub_step_ext_input action="delete_multiple" query="model=20342b7a7d0513107f44d6d5cf94bcb7^sys_idNOT IN28342b7a7d0513107f44d6d5cf94bcba"/>
+    <sys_hub_step_ext_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>lost_item</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>lost_item</label>
+        <mandatory>true</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Script step">20342b7a7d0513107f44d6d5cf94bcb7</model>
+        <model_id>20342b7a7d0513107f44d6d5cf94bcb7</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_input_20342b7a7d0513107f44d6d5cf94bcb7</name>
+        <next_element/>
+        <order>0</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_input</sys_class_name>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 08:06:31</sys_created_on>
+        <sys_id>28342b7a7d0513107f44d6d5cf94bcba</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 08:06:31</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_input>
+    <sys_hub_step_ext_output action="delete_multiple" query="model=20342b7a7d0513107f44d6d5cf94bcb7^sys_idNOT INa4342b7a7d0513107f44d6d5cf94bcc0,a8342b7a7d0513107f44d6d5cf94bcd6,ac342b7a7d0513107f44d6d5cf94bcd1"/>
+    <sys_hub_step_ext_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=1cc7f9ca-0116-429f-82a1-88f733e857b5</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>lostitem</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>lostitem</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Script step">20342b7a7d0513107f44d6d5cf94bcb7</model>
+        <model_id>20342b7a7d0513107f44d6d5cf94bcb7</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_output_20342b7a7d0513107f44d6d5cf94bcb7</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_output</sys_class_name>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 08:06:31</sys_created_on>
+        <sys_id>a4342b7a7d0513107f44d6d5cf94bcc0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 08:06:31</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_output>
+    <sys_hub_step_ext_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=integer,uiTypeLabel=Integer,uiUniqueId=e7efda54-1478-4e03-9a78-404928bc5037</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>candidate_count</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Integer">integer</internal_type>
+        <label>candidate_count</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="Script step">20342b7a7d0513107f44d6d5cf94bcb7</model>
+        <model_id>20342b7a7d0513107f44d6d5cf94bcb7</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_output_20342b7a7d0513107f44d6d5cf94bcb7</name>
+        <next_element/>
+        <order>3</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_output</sys_class_name>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 08:06:31</sys_created_on>
+        <sys_id>a8342b7a7d0513107f44d6d5cf94bcd6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 08:06:31</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_output>
+    <sys_hub_step_ext_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=d6b4cb66-6de3-4347-a651-ef9b77e54747</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>founditems</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>founditems</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Script step">20342b7a7d0513107f44d6d5cf94bcb7</model>
+        <model_id>20342b7a7d0513107f44d6d5cf94bcb7</model_id>
+        <model_table>sys_hub_step_instance</model_table>
+        <name>var__m_sys_hub_step_ext_output_20342b7a7d0513107f44d6d5cf94bcb7</name>
+        <next_element/>
+        <order>2</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_step_ext_output</sys_class_name>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 08:06:31</sys_created_on>
+        <sys_id>ac342b7a7d0513107f44d6d5cf94bcd1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 08:06:31</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_step_ext_output>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=20342b7a7d0513107f44d6d5cf94bcb7"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>candidate_count</element>
+        <help/>
+        <hint/>
+        <label>candidate_count</label>
+        <language>en</language>
+        <name>var__m_sys_hub_step_ext_output_20342b7a7d0513107f44d6d5cf94bcb7</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 08:06:31</sys_created_on>
+        <sys_id>a0342b7a7d0513107f44d6d5cf94bce6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="FindBack" source="x_snc_findback">69177c3195c913107f448240c9fd199e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 08:06:31</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>lostitem</element>
+        <help/>
+        <hint/>
+        <label>lostitem</label>
+        <language>en</language>
+        <name>var__m_sys_hub_step_ext_output_20342b7a7d0513107f44d6d5cf94bcb7</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 08:06:31</sys_created_on>
+        <sys_id>e0342b7a7d0513107f44d6d5cf94bcd0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="FindBack" source="x_snc_findback">69177c3195c913107f448240c9fd199e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 08:06:31</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>founditems</element>
+        <help/>
+        <hint/>
+        <label>founditems</label>
+        <language>en</language>
+        <name>var__m_sys_hub_step_ext_output_20342b7a7d0513107f44d6d5cf94bcb7</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 08:06:31</sys_created_on>
+        <sys_id>ec342b7a7d0513107f44d6d5cf94bcd4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="FindBack" source="x_snc_findback">69177c3195c913107f448240c9fd199e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 08:06:31</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_hub_action_input action="delete_multiple" query="model=9c342b7a7d0513107f44d6d5cf94bc8d^sys_idNOT IN6c342b7a7d0513107f44d6d5cf94bca9"/>
+    <sys_hub_action_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=reference,uiTypeLabel=Reference,uiUniqueId=5a7021d8-0e79-491b-ba97-679e6ce2de6a</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table>x_snc_findback_lost_item</choice_table>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>lost_item</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Reference">reference</internal_type>
+        <label>Lost item</label>
+        <mandatory>true</mandatory>
+        <max_length>32</max_length>
+        <model display_value="FindBack Build Match Inputs">9c342b7a7d0513107f44d6d5cf94bc8d</model>
+        <model_id>9c342b7a7d0513107f44d6d5cf94bc8d</model_id>
+        <model_table>sys_hub_action_type_snapshot</model_table>
+        <name>var__m_sys_hub_action_input_9c342b7a7d0513107f44d6d5cf94bc8d</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference display_value="" name="x_snc_findback_lost_item">x_snc_findback_lost_item</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_input</sys_class_name>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 08:06:31</sys_created_on>
+        <sys_id>6c342b7a7d0513107f44d6d5cf94bca9</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 08:06:31</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=6c342b7a7d0513107f44d6d5cf94bca9"/>
+    <sys_hub_action_output action="delete_multiple" query="model=9c342b7a7d0513107f44d6d5cf94bc8d^sys_idNOT IN24346b7a7d0513107f44d6d5cf94bc09,28346b7a7d0513107f44d6d5cf94bc03,a0342b7a7d0513107f44d6d5cf94bcf2,e0342b7a7d0513107f44d6d5cf94bcf8,ec342b7a7d0513107f44d6d5cf94bcfd"/>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>action_error_output=true,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=boolean,uiTypeLabel=True/False,uiUniqueId=f62e68e2-fe6d-4f34-a56a-09b446e8f536,visible_in_ui=false</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value>true</default_value>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>__dont_treat_as_error__</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="">boolean</internal_type>
+        <label>Don't Treat as Error</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="FindBack Build Match Inputs">9c342b7a7d0513107f44d6d5cf94bc8d</model>
+        <model_id>9c342b7a7d0513107f44d6d5cf94bc8d</model_id>
+        <model_table>sys_hub_action_type_snapshot</model_table>
+        <name>var__m_sys_hub_action_output_9c342b7a7d0513107f44d6d5cf94bc8d</name>
+        <next_element/>
+        <order>5</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 08:06:32</sys_created_on>
+        <sys_id>24346b7a7d0513107f44d6d5cf94bc09</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-14 11:30:06</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=24346b7a7d0513107f44d6d5cf94bc09"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=24346b7a7d0513107f44d6d5cf94bc09"/>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>action_error_output=true,co_type_name=FDACTIONSTATUS,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=object,uiTypeLabel=Object,uiUniqueId=2e617680-c9b7-406f-9de1-7a16f9aad6ec</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>__action_status__</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Action Status</label>
+        <mandatory>false</mandatory>
+        <max_length>65000</max_length>
+        <model display_value="FindBack Build Match Inputs">9c342b7a7d0513107f44d6d5cf94bc8d</model>
+        <model_id>9c342b7a7d0513107f44d6d5cf94bc8d</model_id>
+        <model_table>sys_hub_action_type_snapshot</model_table>
+        <name>var__m_sys_hub_action_output_9c342b7a7d0513107f44d6d5cf94bc8d</name>
+        <next_element/>
+        <order>4</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 08:06:32</sys_created_on>
+        <sys_id>28346b7a7d0513107f44d6d5cf94bc03</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 08:06:32</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=28346b7a7d0513107f44d6d5cf94bc03"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=28346b7a7d0513107f44d6d5cf94bc03"/>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=string,uiTypeLabel=String,uiUniqueId=7d0ca12f-a286-4478-abd7-04ac13e62835</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>lostitem</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Lost Item</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="FindBack Build Match Inputs">9c342b7a7d0513107f44d6d5cf94bc8d</model>
+        <model_id>9c342b7a7d0513107f44d6d5cf94bc8d</model_id>
+        <model_table>sys_hub_action_type_snapshot</model_table>
+        <name>var__m_sys_hub_action_output_9c342b7a7d0513107f44d6d5cf94bc8d</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 08:06:31</sys_created_on>
+        <sys_id>a0342b7a7d0513107f44d6d5cf94bcf2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 08:06:31</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=a0342b7a7d0513107f44d6d5cf94bcf2"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=a0342b7a7d0513107f44d6d5cf94bcf2^sys_idNOT IN34346b7a7d0513107f44d6d5cf94bc2f"/>
+    <sys_hub_input_scripts action="INSERT_OR_UPDATE">
+        <active>false</active>
+        <input_name>lostitem</input_name>
+        <instance>a0342b7a7d0513107f44d6d5cf94bcf2</instance>
+        <referenced_table>sys_hub_action_output</referenced_table>
+        <script>{"lostitem":{"scriptActive":false,"script":"return fd_data._1__script_step.lostitem;"}}</script>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 08:06:32</sys_created_on>
+        <sys_id>34346b7a7d0513107f44d6d5cf94bc2f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 08:06:32</sys_updated_on>
+    </sys_hub_input_scripts>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=string,uiTypeLabel=String,uiUniqueId=f9147901-38f8-4deb-b52d-09935cfbc23a</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>founditems</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Found Items Text</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="FindBack Build Match Inputs">9c342b7a7d0513107f44d6d5cf94bc8d</model>
+        <model_id>9c342b7a7d0513107f44d6d5cf94bc8d</model_id>
+        <model_table>sys_hub_action_type_snapshot</model_table>
+        <name>var__m_sys_hub_action_output_9c342b7a7d0513107f44d6d5cf94bc8d</name>
+        <next_element/>
+        <order>2</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 08:06:32</sys_created_on>
+        <sys_id>e0342b7a7d0513107f44d6d5cf94bcf8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 08:06:32</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=e0342b7a7d0513107f44d6d5cf94bcf8"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=e0342b7a7d0513107f44d6d5cf94bcf8^sys_idNOT INb8346b7a7d0513107f44d6d5cf94bc2f"/>
+    <sys_hub_input_scripts action="INSERT_OR_UPDATE">
+        <active>false</active>
+        <input_name>founditems</input_name>
+        <instance>e0342b7a7d0513107f44d6d5cf94bcf8</instance>
+        <referenced_table>sys_hub_action_output</referenced_table>
+        <script>{"founditems":{"scriptActive":false,"script":"return fd_data._1__script_step.founditems;"}}</script>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 08:06:32</sys_created_on>
+        <sys_id>b8346b7a7d0513107f44d6d5cf94bc2f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 08:06:32</sys_updated_on>
+    </sys_hub_input_scripts>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=integer,uiTypeLabel=Integer,uiUniqueId=dc252f04-f590-4959-833c-e191178cb859</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>candidate_count</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="Integer">integer</internal_type>
+        <label>Candidate Count</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="FindBack Build Match Inputs">9c342b7a7d0513107f44d6d5cf94bc8d</model>
+        <model_id>9c342b7a7d0513107f44d6d5cf94bc8d</model_id>
+        <model_table>sys_hub_action_type_snapshot</model_table>
+        <name>var__m_sys_hub_action_output_9c342b7a7d0513107f44d6d5cf94bc8d</name>
+        <next_element/>
+        <order>3</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 08:06:32</sys_created_on>
+        <sys_id>ec342b7a7d0513107f44d6d5cf94bcfd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 08:06:32</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=ec342b7a7d0513107f44d6d5cf94bcfd"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=ec342b7a7d0513107f44d6d5cf94bcfd^sys_idNOT IN30346b7a7d0513107f44d6d5cf94bc30"/>
+    <sys_hub_input_scripts action="INSERT_OR_UPDATE">
+        <active>false</active>
+        <input_name>candidate_count</input_name>
+        <instance>ec342b7a7d0513107f44d6d5cf94bcfd</instance>
+        <referenced_table>sys_hub_action_output</referenced_table>
+        <script>{"candidate_count":{"scriptActive":false,"script":"return fd_data._1__script_step.candidate_count;"}}</script>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 08:06:32</sys_created_on>
+        <sys_id>30346b7a7d0513107f44d6d5cf94bc30</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 08:06:32</sys_updated_on>
+    </sys_hub_input_scripts>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=9c342b7a7d0513107f44d6d5cf94bc8d"/>
+    <sys_hub_action_status_metadata action="delete_multiple" query="action_type_id=9c342b7a7d0513107f44d6d5cf94bc8d^sys_idNOT IN74346b7a7d0513107f44d6d5cf94bc34"/>
+    <sys_hub_action_status_metadata action="INSERT_OR_UPDATE">
+        <action_type_id display_value="FindBack Build Match Inputs">9c342b7a7d0513107f44d6d5cf94bc8d</action_type_id>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 08:06:32</sys_created_on>
+        <sys_id>74346b7a7d0513107f44d6d5cf94bc34</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 08:06:32</sys_updated_on>
+    </sys_hub_action_status_metadata>
+    <sys_hub_status_condition action="delete_multiple" query="action_status_metadata_id=74346b7a7d0513107f44d6d5cf94bc34"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>lost_item</element>
+        <help/>
+        <hint/>
+        <label>Lost item</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_input_9c342b7a7d0513107f44d6d5cf94bc8d</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 08:06:31</sys_created_on>
+        <sys_id>60342b7a7d0513107f44d6d5cf94bcb0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="FindBack" source="x_snc_findback">69177c3195c913107f448240c9fd199e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 08:06:31</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_action_input_9c342b7a7d0513107f44d6d5cf94bc8d"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>founditems</element>
+        <help/>
+        <hint/>
+        <label>Found Items Text</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_9c342b7a7d0513107f44d6d5cf94bc8d</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 08:06:32</sys_created_on>
+        <sys_id>24342b7a7d0513107f44d6d5cf94bcfc</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="FindBack" source="x_snc_findback">69177c3195c913107f448240c9fd199e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 08:06:32</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>lostitem</element>
+        <help/>
+        <hint/>
+        <label>Lost Item</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_9c342b7a7d0513107f44d6d5cf94bc8d</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 08:06:31</sys_created_on>
+        <sys_id>28342b7a7d0513107f44d6d5cf94bcf6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="FindBack" source="x_snc_findback">69177c3195c913107f448240c9fd199e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 08:06:31</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>__action_status__</element>
+        <help/>
+        <hint/>
+        <label>Action Status</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_9c342b7a7d0513107f44d6d5cf94bc8d</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 08:06:32</sys_created_on>
+        <sys_id>68346b7a7d0513107f44d6d5cf94bc07</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="FindBack" source="x_snc_findback">69177c3195c913107f448240c9fd199e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 08:06:32</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>candidate_count</element>
+        <help/>
+        <hint/>
+        <label>Candidate Count</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_9c342b7a7d0513107f44d6d5cf94bc8d</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 08:06:32</sys_created_on>
+        <sys_id>6c346b7a7d0513107f44d6d5cf94bc01</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="FindBack" source="x_snc_findback">69177c3195c913107f448240c9fd199e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 08:06:32</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>__dont_treat_as_error__</element>
+        <help/>
+        <hint/>
+        <label>Don't Treat as Error</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_9c342b7a7d0513107f44d6d5cf94bc8d</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 08:06:32</sys_created_on>
+        <sys_id>b0346b7a7d0513107f44d6d5cf94bc29</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="FindBack" source="x_snc_findback">69177c3195c913107f448240c9fd199e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 08:06:32</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_action_output_9c342b7a7d0513107f44d6d5cf94bc8d"/>
+    <sys_hub_action_type_definition action="UPDATE">
+        <sys_id>b4b3033a7d0113107f44d6d5cf94bc2d</sys_id>
+        <latest_snapshot>9c342b7a7d0513107f44d6d5cf94bc8d</latest_snapshot>
+        <compiler_build>glide-australia-02-11-2026__patch3-hotfix1-06-18-2026_06-19-2026_0938.zip</compiler_build>
+    </sys_hub_action_type_definition>
+</record_update>

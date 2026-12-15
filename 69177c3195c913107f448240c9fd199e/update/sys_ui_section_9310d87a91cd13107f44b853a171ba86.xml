@@ -1,0 +1,365 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="" section_id="9310d87a91cd13107f44b853a171ba86" sys_domain="global" table="x_snc_findback_verification_case" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>number</element>
+            <position>0</position>
+            <sys_created_by>chaitanya.k</sys_created_by>
+            <sys_created_on>2026-12-12 16:49:22</sys_created_on>
+            <sys_id>25425c7e91cd13107f44b853a171bab0</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_findback_verification_case" sys_domain="global" view="Default view">9310d87a91cd13107f44b853a171ba86</sys_ui_section>
+            <sys_updated_by>chaitanya.k</sys_updated_by>
+            <sys_updated_on>2026-12-12 16:49:22</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>assigned_to</element>
+            <position>1</position>
+            <sys_created_by>chaitanya.k</sys_created_by>
+            <sys_created_on>2026-12-12 16:49:22</sys_created_on>
+            <sys_id>2d425c7e91cd13107f44b853a171bab0</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_findback_verification_case" sys_domain="global" view="Default view">9310d87a91cd13107f44b853a171ba86</sys_ui_section>
+            <sys_updated_by>chaitanya.k</sys_updated_by>
+            <sys_updated_on>2026-12-12 16:49:22</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>cmdb_ci</element>
+            <position>2</position>
+            <sys_created_by>chaitanya.k</sys_created_by>
+            <sys_created_on>2026-12-12 16:49:22</sys_created_on>
+            <sys_id>25425c7e91cd13107f44b853a171bab1</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_findback_verification_case" sys_domain="global" view="Default view">9310d87a91cd13107f44b853a171ba86</sys_ui_section>
+            <sys_updated_by>chaitanya.k</sys_updated_by>
+            <sys_updated_on>2026-12-12 16:49:22</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>active</element>
+            <position>3</position>
+            <sys_created_by>chaitanya.k</sys_created_by>
+            <sys_created_on>2026-12-12 16:49:22</sys_created_on>
+            <sys_id>2d425c7e91cd13107f44b853a171bab1</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_findback_verification_case" sys_domain="global" view="Default view">9310d87a91cd13107f44b853a171ba86</sys_ui_section>
+            <sys_updated_by>chaitanya.k</sys_updated_by>
+            <sys_updated_on>2026-12-12 16:49:22</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>4</position>
+            <sys_created_by>chaitanya.k</sys_created_by>
+            <sys_created_on>2026-12-12 16:49:22</sys_created_on>
+            <sys_id>25425c7e91cd13107f44b853a171bab2</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_findback_verification_case" sys_domain="global" view="Default view">9310d87a91cd13107f44b853a171ba86</sys_ui_section>
+            <sys_updated_by>chaitanya.k</sys_updated_by>
+            <sys_updated_on>2026-12-12 16:49:22</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>priority</element>
+            <position>5</position>
+            <sys_created_by>chaitanya.k</sys_created_by>
+            <sys_created_on>2026-12-12 16:49:22</sys_created_on>
+            <sys_id>2d425c7e91cd13107f44b853a171bab2</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_findback_verification_case" sys_domain="global" view="Default view">9310d87a91cd13107f44b853a171ba86</sys_ui_section>
+            <sys_updated_by>chaitanya.k</sys_updated_by>
+            <sys_updated_on>2026-12-12 16:49:22</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>state</element>
+            <position>6</position>
+            <sys_created_by>chaitanya.k</sys_created_by>
+            <sys_created_on>2026-12-12 16:49:22</sys_created_on>
+            <sys_id>25425c7e91cd13107f44b853a171bab3</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_findback_verification_case" sys_domain="global" view="Default view">9310d87a91cd13107f44b853a171ba86</sys_ui_section>
+            <sys_updated_by>chaitanya.k</sys_updated_by>
+            <sys_updated_on>2026-12-12 16:49:22</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>parent</element>
+            <position>7</position>
+            <sys_created_by>chaitanya.k</sys_created_by>
+            <sys_created_on>2026-12-12 16:49:22</sys_created_on>
+            <sys_id>2d425c7e91cd13107f44b853a171bab3</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_findback_verification_case" sys_domain="global" view="Default view">9310d87a91cd13107f44b853a171ba86</sys_ui_section>
+            <sys_updated_by>chaitanya.k</sys_updated_by>
+            <sys_updated_on>2026-12-12 16:49:22</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.end_split</element>
+            <position>8</position>
+            <sys_created_by>chaitanya.k</sys_created_by>
+            <sys_created_on>2026-12-12 16:49:22</sys_created_on>
+            <sys_id>25425c7e91cd13107f44b853a171bab4</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_findback_verification_case" sys_domain="global" view="Default view">9310d87a91cd13107f44b853a171ba86</sys_ui_section>
+            <sys_updated_by>chaitanya.k</sys_updated_by>
+            <sys_updated_on>2026-12-12 16:49:22</sys_updated_on>
+            <sys_user/>
+            <type>.end_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>short_description</element>
+            <position>9</position>
+            <sys_created_by>chaitanya.k</sys_created_by>
+            <sys_created_on>2026-12-12 16:49:22</sys_created_on>
+            <sys_id>2d425c7e91cd13107f44b853a171bab4</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_findback_verification_case" sys_domain="global" view="Default view">9310d87a91cd13107f44b853a171ba86</sys_ui_section>
+            <sys_updated_by>chaitanya.k</sys_updated_by>
+            <sys_updated_on>2026-12-12 16:49:22</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>description</element>
+            <position>10</position>
+            <sys_created_by>chaitanya.k</sys_created_by>
+            <sys_created_on>2026-12-12 16:49:22</sys_created_on>
+            <sys_id>25425c7e91cd13107f44b853a171bab5</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_findback_verification_case" sys_domain="global" view="Default view">9310d87a91cd13107f44b853a171ba86</sys_ui_section>
+            <sys_updated_by>chaitanya.k</sys_updated_by>
+            <sys_updated_on>2026-12-12 16:49:22</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>work_notes</element>
+            <position>11</position>
+            <sys_created_by>chaitanya.k</sys_created_by>
+            <sys_created_on>2026-12-12 16:49:22</sys_created_on>
+            <sys_id>2d425c7e91cd13107f44b853a171bab5</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_findback_verification_case" sys_domain="global" view="Default view">9310d87a91cd13107f44b853a171ba86</sys_ui_section>
+            <sys_updated_by>chaitanya.k</sys_updated_by>
+            <sys_updated_on>2026-12-12 16:49:22</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>u_match_candidate</element>
+            <position>12</position>
+            <sys_created_by>chaitanya.k</sys_created_by>
+            <sys_created_on>2026-12-12 16:49:22</sys_created_on>
+            <sys_id>25425c7e91cd13107f44b853a171bab6</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_findback_verification_case" sys_domain="global" view="Default view">9310d87a91cd13107f44b853a171ba86</sys_ui_section>
+            <sys_updated_by>chaitanya.k</sys_updated_by>
+            <sys_updated_on>2026-12-12 16:49:22</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>u_lost_item</element>
+            <position>13</position>
+            <sys_created_by>chaitanya.k</sys_created_by>
+            <sys_created_on>2026-12-12 16:49:22</sys_created_on>
+            <sys_id>2d425c7e91cd13107f44b853a171bab6</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_findback_verification_case" sys_domain="global" view="Default view">9310d87a91cd13107f44b853a171ba86</sys_ui_section>
+            <sys_updated_by>chaitanya.k</sys_updated_by>
+            <sys_updated_on>2026-12-12 16:49:22</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>u_found_item</element>
+            <position>14</position>
+            <sys_created_by>chaitanya.k</sys_created_by>
+            <sys_created_on>2026-12-12 16:49:22</sys_created_on>
+            <sys_id>25425c7e91cd13107f44b853a171bab7</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_findback_verification_case" sys_domain="global" view="Default view">9310d87a91cd13107f44b853a171ba86</sys_ui_section>
+            <sys_updated_by>chaitanya.k</sys_updated_by>
+            <sys_updated_on>2026-12-12 16:49:22</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>u_claimant</element>
+            <position>15</position>
+            <sys_created_by>chaitanya.k</sys_created_by>
+            <sys_created_on>2026-12-12 16:49:22</sys_created_on>
+            <sys_id>2d425c7e91cd13107f44b853a171bab7</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_findback_verification_case" sys_domain="global" view="Default view">9310d87a91cd13107f44b853a171ba86</sys_ui_section>
+            <sys_updated_by>chaitanya.k</sys_updated_by>
+            <sys_updated_on>2026-12-12 16:49:22</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>u_question</element>
+            <position>16</position>
+            <sys_created_by>chaitanya.k</sys_created_by>
+            <sys_created_on>2026-12-12 16:49:22</sys_created_on>
+            <sys_id>a1425c7e91cd13107f44b853a171bad1</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_findback_verification_case" sys_domain="global" view="Default view">9310d87a91cd13107f44b853a171ba86</sys_ui_section>
+            <sys_updated_by>chaitanya.k</sys_updated_by>
+            <sys_updated_on>2026-12-12 16:49:22</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>u_claimant_answer</element>
+            <position>17</position>
+            <sys_created_by>chaitanya.k</sys_created_by>
+            <sys_created_on>2026-12-12 16:49:22</sys_created_on>
+            <sys_id>a9425c7e91cd13107f44b853a171bad1</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_findback_verification_case" sys_domain="global" view="Default view">9310d87a91cd13107f44b853a171ba86</sys_ui_section>
+            <sys_updated_by>chaitanya.k</sys_updated_by>
+            <sys_updated_on>2026-12-12 16:49:22</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>u_attempts</element>
+            <position>18</position>
+            <sys_created_by>chaitanya.k</sys_created_by>
+            <sys_created_on>2026-12-12 16:49:22</sys_created_on>
+            <sys_id>a1425c7e91cd13107f44b853a171bad2</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_findback_verification_case" sys_domain="global" view="Default view">9310d87a91cd13107f44b853a171ba86</sys_ui_section>
+            <sys_updated_by>chaitanya.k</sys_updated_by>
+            <sys_updated_on>2026-12-12 16:49:22</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>u_ai_verdict</element>
+            <position>19</position>
+            <sys_created_by>chaitanya.k</sys_created_by>
+            <sys_created_on>2026-12-12 16:49:22</sys_created_on>
+            <sys_id>a9425c7e91cd13107f44b853a171bad2</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_findback_verification_case" sys_domain="global" view="Default view">9310d87a91cd13107f44b853a171ba86</sys_ui_section>
+            <sys_updated_by>chaitanya.k</sys_updated_by>
+            <sys_updated_on>2026-12-12 16:49:22</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>u_ai_confidence</element>
+            <position>20</position>
+            <sys_created_by>chaitanya.k</sys_created_by>
+            <sys_created_on>2026-12-12 16:49:22</sys_created_on>
+            <sys_id>a1425c7e91cd13107f44b853a171bad3</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_findback_verification_case" sys_domain="global" view="Default view">9310d87a91cd13107f44b853a171ba86</sys_ui_section>
+            <sys_updated_by>chaitanya.k</sys_updated_by>
+            <sys_updated_on>2026-12-12 16:49:22</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>u_ai_reason</element>
+            <position>21</position>
+            <sys_created_by>chaitanya.k</sys_created_by>
+            <sys_created_on>2026-12-12 16:49:22</sys_created_on>
+            <sys_id>a9425c7e91cd13107f44b853a171bad3</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_findback_verification_case" sys_domain="global" view="Default view">9310d87a91cd13107f44b853a171ba86</sys_ui_section>
+            <sys_updated_by>chaitanya.k</sys_updated_by>
+            <sys_updated_on>2026-12-12 16:49:22</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>u_decision</element>
+            <position>22</position>
+            <sys_created_by>chaitanya.k</sys_created_by>
+            <sys_created_on>2026-12-12 16:49:22</sys_created_on>
+            <sys_id>a1425c7e91cd13107f44b853a171bad4</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_findback_verification_case" sys_domain="global" view="Default view">9310d87a91cd13107f44b853a171ba86</sys_ui_section>
+            <sys_updated_by>chaitanya.k</sys_updated_by>
+            <sys_updated_on>2026-12-12 16:49:22</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>u_rejection_reason</element>
+            <position>23</position>
+            <sys_created_by>chaitanya.k</sys_created_by>
+            <sys_created_on>2026-12-12 16:49:22</sys_created_on>
+            <sys_id>a9425c7e91cd13107f44b853a171bad4</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_findback_verification_case" sys_domain="global" view="Default view">9310d87a91cd13107f44b853a171ba86</sys_ui_section>
+            <sys_updated_by>chaitanya.k</sys_updated_by>
+            <sys_updated_on>2026-12-12 16:49:22</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption/>
+            <header>false</header>
+            <name>x_snc_findback_verification_case</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>chaitanya.k</sys_created_by>
+            <sys_created_on>2026-12-12 16:39:56</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>9310d87a91cd13107f44b853a171ba86</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_snc_findback_verification_case</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="FindBack" source="x_snc_findback">69177c3195c913107f448240c9fd199e</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+            <sys_update_name>sys_ui_section_9310d87a91cd13107f44b853a171ba86</sys_update_name>
+            <sys_updated_by>chaitanya.k</sys_updated_by>
+            <sys_updated_on>2026-12-12 16:39:56</sys_updated_on>
+            <sys_user/>
+            <title>true</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>

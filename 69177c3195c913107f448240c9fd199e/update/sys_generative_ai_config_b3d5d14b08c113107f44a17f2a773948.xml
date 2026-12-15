@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_generative_ai_config">
+    <sys_generative_ai_config action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <additional_configurations>{"skill_config_id":"c8e5d14b08c113107f44a17f2a773961"}</additional_configurations>
+        <ai_suggested>false</ai_suggested>
+        <definition>ffd5d14b08c113107f44a17f2a77393a</definition>
+        <definition_table>sys_one_extend_capability_definition</definition_table>
+        <documentation/>
+        <max_tokens>500</max_tokens>
+        <min_word_count>-1</min_word_count>
+        <model>llm_generic_small</model>
+        <name>Incident Summarization</name>
+        <parent/>
+        <prompt>You assist a campus lost-and-found administrator. Compare a claimant's answer with the hidden identifying details recorded when the item was found.
+
+Question asked: {{question}}
+Hidden details (administrator only): {{hiddenmarks}}
+Claimant's answer: {{claimantanswer}}
+
+Judge whether the answer describes the same SPECIFIC details. Accept different wording and spelling.
+Do not accept vague or generic answers such as "it has a sticker".
+You do not decide ownership; you only advise the administrator.
+confidence is how sure you are, from 0 (not sure) to 100 (certain).
+
+Reply with ONLY valid JSON, no other text:
+{"verdict":"Likely owner|Unclear|Unlikely","confidence":&lt;number 0-100&gt;,"reason":"one sentence"}</prompt>
+        <prompt_template_role>user</prompt_template_role>
+        <provider_company/>
+        <request_tokens>32018</request_tokens>
+        <show_in_prompt_library>true</show_in_prompt_library>
+        <state>published</state>
+        <structured_output_enabled>false</structured_output_enabled>
+        <structured_output_schema/>
+        <sys_class_name>sys_generative_ai_config</sys_class_name>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 16:23:12</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>b3d5d14b08c113107f44a17f2a773948</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_name>ffd5d14b08c113107f44a17f2a77393a</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="FindBack" source="x_snc_findback">69177c3195c913107f448240c9fd199e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_update_name>sys_generative_ai_config_b3d5d14b08c113107f44a17f2a773948</sys_update_name>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 16:38:11</sys_updated_on>
+        <temperature>0.2</temperature>
+        <thinking_tokens>0</thinking_tokens>
+        <version>1</version>
+    </sys_generative_ai_config>
+</record_update>

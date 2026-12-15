@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_agent_access_role_mapping">
+    <sys_agent_access_role_mapping action="INSERT_OR_UPDATE">
+        <agent_access_config display_value="FindBack Answer Check v2">89e5d14b08c113107f44a17f2a7739b1</agent_access_config>
+        <role display_value="x_snc_findback.user" name="x_snc_findback.user">35177c3195c913107f448240c9fd19c2</role>
+        <sys_class_name>sys_agent_access_role_mapping</sys_class_name>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 16:23:16</sys_created_on>
+        <sys_id>09e5d14b08c113107f44a17f2a7739b4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>FindBack Answer Check v2.x_snc_findback.user</sys_name>
+        <sys_package display_value="FindBack" source="x_snc_findback">69177c3195c913107f448240c9fd199e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_update_name>sys_agent_access_role_mapping_09e5d14b08c113107f44a17f2a7739b4</sys_update_name>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 16:23:16</sys_updated_on>
+    </sys_agent_access_role_mapping>
+</record_update>

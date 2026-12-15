@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_one_extend_definition_attribute">
+    <sys_one_extend_definition_attribute action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <advanced>false</advanced>
+        <apply_filter>false</apply_filter>
+        <attribute_label/>
+        <capability display_value="FindBack Ownership Question v2">3fc7414f084113107f44a17f2a7739ae</capability>
+        <choice_list/>
+        <contains_large_input>false</contains_large_input>
+        <data_type>string</data_type>
+        <default_value>BTS sticker on the lid, small crack near the hinge</default_value>
+        <definition/>
+        <description>Hidden identifying marks of the found item</description>
+        <group/>
+        <hidden>false</hidden>
+        <info/>
+        <label>identifyingmarks</label>
+        <mandatory>true</mandatory>
+        <name>identifyingmarks</name>
+        <order>100</order>
+        <schema>{}</schema>
+        <sys_class_name>sys_one_extend_definition_attribute</sys_class_name>
+        <sys_created_by>leela.k</sys_created_by>
+        <sys_created_on>2026-12-13 15:34:42</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>61cac983088113107f44a17f2a773960</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>identifyingmarks</sys_name>
+        <sys_package display_value="FindBack" source="x_snc_findback">69177c3195c913107f448240c9fd199e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_update_name>sys_one_extend_definition_attribute_61cac983088113107f44a17f2a773960</sys_update_name>
+        <sys_updated_by>leela.k</sys_updated_by>
+        <sys_updated_on>2026-12-13 15:34:42</sys_updated_on>
+        <translate>false</translate>
+        <truncate>false</truncate>
+        <type>input</type>
+        <user_query>false</user_query>
+    </sys_one_extend_definition_attribute>
+    <sys_translated_text action="delete_multiple" query="documentkey=61cac983088113107f44a17f2a773960"/>
+</record_update>

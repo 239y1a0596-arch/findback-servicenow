@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_number">
+    <sys_number action="INSERT_OR_UPDATE">
+        <category display_value="" name="x_snc_findback_custody_event">x_snc_findback_custody_event</category>
+        <maximum_digits>7</maximum_digits>
+        <number>1000</number>
+        <prefix>CUS</prefix>
+        <sys_class_name>sys_number</sys_class_name>
+        <sys_created_by>chaitanya.k</sys_created_by>
+        <sys_created_on>2026-12-12 17:05:04</sys_created_on>
+        <sys_id>2fd59076910153107f44b853a171ba4c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>CUS</sys_name>
+        <sys_package display_value="FindBack" source="x_snc_findback">69177c3195c913107f448240c9fd199e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_update_name>sys_number_2fd59076910153107f44b853a171ba4c</sys_update_name>
+        <sys_updated_by>chaitanya.k</sys_updated_by>
+        <sys_updated_on>2026-12-12 17:05:04</sys_updated_on>
+    </sys_number>
+</record_update>

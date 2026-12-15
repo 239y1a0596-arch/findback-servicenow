@@ -1,0 +1,1056 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=693000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>When ID is checked and the claimant acknowledges receipt, close the handover and mark the lost and found items as Returned.</description>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>findback_handover_complete</internal_name>
+        <label_cache>[{"name":"Updated_1.current","label":"Trigger - Record Updated➛Handover Task Record","reference":"x_snc_findback_handover_task","reference_display":"Handover Task","type":"reference","base_type":"reference","usedInstances":{"ba46a3b9-05da-4731-a640-b5601c8f8e3f":["record"]},"attributes":{}},{"name":"Updated_1.run_start_date_time","label":"Trigger - Record Updated➛Run Start Date/Time","type":"glide_date_time","base_type":"glide_date_time","usedInstances":{"ba46a3b9-05da-4731-a640-b5601c8f8e3f":["u_handed_over_at"]},"attributes":{"test_input_hidden":"true"}},{"name":"Updated_1.current.u_found_item","label":"Trigger - Record Updated➛Handover Task Record➛Found item","reference":"x_snc_findback_found_item","reference_display":"Found Item","type":"reference","base_type":"reference","parent_table_name":"x_snc_findback_handover_task","column_name":"u_found_item","usedInstances":{"fb6449b1-dae0-47a1-9062-df4e91379546":["record"]}},{"name":"Updated_1.current.u_lost_item","label":"Trigger - Record Updated➛Handover Task Record➛Lost item","reference":"x_snc_findback_lost_item","reference_display":"Lost Item","type":"reference","base_type":"reference","parent_table_name":"x_snc_findback_handover_task","column_name":"u_lost_item","usedInstances":{"087f4f7a-b5d3-4f9f-b401-1e34349693a6":["record"]}}]</label_cache>
+        <master_snapshot>b48c51e3184513107f44405ca25a9a69</master_snapshot>
+        <master_snapshot_digest/>
+        <name>FindBack Handover Complete</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>098c51e3184513107f44405ca25a9aa3</remote_trigger_id>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>shirisha.m</sys_created_by>
+        <sys_created_on>2026-12-15 05:57:36</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>6bd91d2f180513107f44405ca25a9adb</sys_id>
+        <sys_mod_count>13</sys_mod_count>
+        <sys_name>FindBack Handover Complete</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="FindBack" source="x_snc_findback">69177c3195c913107f448240c9fd199e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_update_name>sys_hub_flow_6bd91d2f180513107f44405ca25a9adb</sys_update_name>
+        <sys_updated_by>shirisha.m</sys_updated_by>
+        <sys_updated_on>2026-12-15 06:09:16</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record>5d8c51e3184513107f44405ca25a9ae7</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=6bd91d2f180513107f44405ca25a9adb"/>
+    <sys_variable_value action="delete_multiple" query="document_key=6bd91d2f180513107f44405ca25a9adb"/>
+    <sys_flow_record_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <condition table="x_snc_findback_handover_task">u_id_checked=true^u_claimant_acknowledged=true^active=true<item endquery="false" field="u_id_checked" goto="false" newquery="false" operator="=" or="false" value="true"/>
+            <item endquery="false" field="u_claimant_acknowledged" goto="false" newquery="false" operator="=" or="false" value="true"/>
+            <item endquery="false" field="active" goto="false" newquery="false" operator="=" or="false" value="true"/>
+        </condition>
+        <name/>
+        <on_delete>false</on_delete>
+        <on_insert>false</on_insert>
+        <on_update>true</on_update>
+        <published_version/>
+        <run_flow_in>background</run_flow_in>
+        <run_on_extended>false</run_on_extended>
+        <run_when_setting>both</run_when_setting>
+        <run_when_user_list/>
+        <run_when_user_setting>any</run_when_user_setting>
+        <sys_class_name>sys_flow_record_trigger</sys_class_name>
+        <sys_created_by>shirisha.m</sys_created_by>
+        <sys_created_on>2026-12-15 06:09:11</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>098c51e3184513107f44405ca25a9aa3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_updated_by>shirisha.m</sys_updated_by>
+        <sys_updated_on>2026-12-15 06:09:11</sys_updated_on>
+        <table>x_snc_findback_handover_task</table>
+        <trigger_definition/>
+    </sys_flow_record_trigger>
+    <sys_trigger_runner_mapping action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <data>{"run_flow_in":"background","run_when_user_list":[],"run_when_setting":"both","run_when_user_setting":"any","run_on_extended":"false"}</data>
+        <identifier>6bd91d2f180513107f44405ca25a9adb</identifier>
+        <identifier_type>flow</identifier_type>
+        <runner>FDTriggerRunner</runner>
+        <sys_created_by>shirisha.m</sys_created_by>
+        <sys_created_on>2026-12-15 06:09:11</sys_created_on>
+        <sys_id>098c51e3184513107f44405ca25a9aa4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>shirisha.m</sys_updated_by>
+        <sys_updated_on>2026-12-15 06:09:11</sys_updated_on>
+        <trigger display_value="">098c51e3184513107f44405ca25a9aa3</trigger>
+    </sys_trigger_runner_mapping>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=6bd91d2f180513107f44405ca25a9adb^sys_idNOT IN098c51e3184513107f44405ca25a9aa4"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=6bd91d2f180513107f44405ca25a9adb"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=6bd91d2f180513107f44405ca25a9adb^sys_idNOT INe7d91d2f180513107f44405ca25a9adc"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>6bd91d2f180513107f44405ca25a9adb</id>
+        <name>FindBack Handover Complete</name>
+        <sys_created_by>shirisha.m</sys_created_by>
+        <sys_created_on>2026-12-15 05:57:36</sys_created_on>
+        <sys_id>e7d91d2f180513107f44405ca25a9adc</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>shirisha.m</sys_updated_by>
+        <sys_updated_on>2026-12-15 05:57:36</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=e7d91d2f180513107f44405ca25a9adc"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=6bd91d2f180513107f44405ca25a9adb^sys_idNOT IN42f9d96f180513107f44405ca25a9a15,46f9d96f180513107f44405ca25a9a0a,7df9996f180513107f44405ca25a9a2f"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>child_label=FDChangeDetails,child_name=FDChangeDetails,child_type=object,child_type_label=Object,co_type_name=FDCollection,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=array.object,uiTypeLabel=Array.Object</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>changed_fields</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Changed Fields</label>
+        <mandatory>false</mandatory>
+        <max_length>4000</max_length>
+        <model display_value="FindBack Handover Complete">6bd91d2f180513107f44405ca25a9adb</model>
+        <model_id>6bd91d2f180513107f44405ca25a9adb</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_6bd91d2f180513107f44405ca25a9adb</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>shirisha.m</sys_created_by>
+        <sys_created_on>2026-12-15 05:58:03</sys_created_on>
+        <sys_id>42f9d96f180513107f44405ca25a9a15</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>shirisha.m</sys_updated_by>
+        <sys_updated_on>2026-12-15 05:58:03</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=42f9d96f180513107f44405ca25a9a15"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="FindBack Handover Complete">6bd91d2f180513107f44405ca25a9adb</model>
+        <model_id>6bd91d2f180513107f44405ca25a9adb</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_6bd91d2f180513107f44405ca25a9adb</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>shirisha.m</sys_created_by>
+        <sys_created_on>2026-12-15 05:58:03</sys_created_on>
+        <sys_id>46f9d96f180513107f44405ca25a9a0a</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>shirisha.m</sys_updated_by>
+        <sys_updated_on>2026-12-15 06:09:09</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=46f9d96f180513107f44405ca25a9a0a"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="FindBack Handover Complete">6bd91d2f180513107f44405ca25a9adb</model>
+        <model_id>6bd91d2f180513107f44405ca25a9adb</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_6bd91d2f180513107f44405ca25a9adb</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>shirisha.m</sys_created_by>
+        <sys_created_on>2026-12-15 05:58:02</sys_created_on>
+        <sys_id>7df9996f180513107f44405ca25a9a2f</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>shirisha.m</sys_updated_by>
+        <sys_updated_on>2026-12-15 06:09:09</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=7df9996f180513107f44405ca25a9a2f"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=6bd91d2f180513107f44405ca25a9adb"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=6bd91d2f180513107f44405ca25a9adb"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=6bd91d2f180513107f44405ca25a9adb^sys_idNOT INe9f9956f180513107f44405ca25a9aed"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="FindBack Handover Complete">6bd91d2f180513107f44405ca25a9adb</flow>
+        <generation_source/>
+        <name>Updated</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>shirisha.m</sys_created_by>
+        <sys_created_on>2026-12-15 05:58:02</sys_created_on>
+        <sys_id>e9f9956f180513107f44405ca25a9aed</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>shirisha.m</sys_updated_by>
+        <sys_updated_on>2026-12-15 06:09:09</sys_updated_on>
+        <trigger_definition display_value="Updated">bb695e60c31322002841b63b12d3aea5</trigger_definition>
+        <trigger_inputs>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</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_update</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=6bd91d2f180513107f44405ca25a9adb^sys_idNOT INbdca596f180513107f44405ca25a9a78,f7bb5963184513107f44405ca25a9a66,1c0c91a3184513107f44405ca25a9a3f"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="FindBack Handover Complete">6bd91d2f180513107f44405ca25a9adb</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>shirisha.m</sys_created_by>
+        <sys_created_on>2026-12-15 06:01:35</sys_created_on>
+        <sys_id>bdca596f180513107f44405ca25a9a78</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-12-15 06:10:22</sys_updated_on>
+        <ui_id>ba46a3b9-05da-4731-a640-b5601c8f8e3f</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVXU/bMBT9K5WfqyppAEHfJiq0SQwkYLwwsG5sh1o4TuaPQlf1v+/GdkoEiIHEHtD6dr/sc0/Pia/WRHIyIzuCZ/lBvseKvCimWTbd38nLvaLMp7wAIXIyJhpqgZ1GsMZwjJegfJdYr3+0HJzgNJ8wb4zQbrPBOpe2VbC6TG2YYQupONbJ7Op6TFoweKIThszWT0pvhaSgFApbz3pMTzG6VdvFvGG+RlxU9snjNDlPldG3OVZwqIOTZ2MiHpzQXCCQCpQVY1KDxi0bsyIzZzwmjAB+qtVq27GQ2sVFa3iw8jfevJN1fZXAzVgiYRvSRFBMV3NwcI4nM+fNlq9GMmEjJ1xU4JU7HOZiw2nrZKPjiINS9dON8rU+iYyQ7QGD/8NbBCHabs8OeVyrOl8092c9yCOpAyVpRdUwUNsInDOy9K6DsyZCicBxDW0r9S1tTbOUYRih1JNbhcGkUs093mnlrZ4A63BPkFWYHGF+HtKXYGS3xHc8Boc3Y2JX9lCBtY+rIIf0l++QxMXSCjSwECigQQndMDOydV/wqqVIwDfjJPpy9zWFsYNHQQ3OfBT+A7Wa0QoZKoHd0QUKpFkKQx3Yu+f6/5rKo4tYfp8Z3gC1N8NFkMDL0JMfnuWOh7Ojk1hIbtj9MDfsfyY3pDU+vR3+ZoJs+upndqCkoHs7MIAPmscPf5A9uJ8+ywo+fA+M19Q6MI52GepkLTabG8w4EZuLGwioYhSQPbfOP7vnfR58A1O9B4+kUNy+QF1vQFHjgog0UvnEhKk4ukzF7bP0YU7M97Lw+0R+/G9ep+s/cVYQu5QJAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=bdca596f180513107f44405ca25a9a78"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="FindBack Handover Complete">6bd91d2f180513107f44405ca25a9adb</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>shirisha.m</sys_created_by>
+        <sys_created_on>2026-12-15 06:05:49</sys_created_on>
+        <sys_id>f7bb5963184513107f44405ca25a9a66</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-12-15 06:10:22</sys_updated_on>
+        <ui_id>fb6449b1-dae0-47a1-9062-df4e91379546</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVXWvbMBT9K0HPwdhxGtq8jYbAoGuh3fLSFSNL142YLHv6SJOF/Pdd27JjktCl0Jcwv+l+SOccnWs9b4ngZErGwMPoJpqwOIrjURiOrsdROonTaMRjChCRIVE0B6zUwArNcb2i0lWB7fZHyakFnkQBc1qDsoFLssIpnggL+W6HxVyYUtLNwvdghC2F5FhMps8vQ1JSjdtb0GS6PUidi0/SFCSWPrYADwHbTVmtecFcjiAT0QbvfOfMZwZfZ5jBpgpOFA4JrC0oDggko9LAkORUIeVCb8jUaocBDZQ/KLnpKpZC2YZoTtdG/MGTx2FVlwEyY16Ebpl4gZpwNqOWPuHOzDrd6VUIBqbRhENGnbS3/VhT8FBaUaimxdJUtt2FdLm6bxQh3Qa9+3AGQUBZ8ayQN7Syp2Xx9tiCnAtVS+IpyoJR2a2otVqkzlZwtgQk1BrntCyFek1KXaxE3YxQ8uBV4iLIZPGGZxrxqgLKKtwBqkqDOcZndXhBtahIfMNtsHk3JGZjbiU1Zk8FNUx+uwpJQ8xTSGoVagmS2glVM9OitF/wqBV44Luhn4D06j2HsZu9oXp77qdgnRjFkgwVSin71bP/sfnnVW7gcx8bgzNAtmPwvb7806D9JBzF7vq9g/sm4efg6tPm4PqS5sDTuPhB+Jf9w9G7P9iek2rHm571jcW//08XhjG6FS9KAT82/emij7n/DIyt++cCJDcnQLfWhxzRWUgaEgf298nBwie7p+DTZiCahPV3QZPw37wIL38Bu1rdPhUJAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=f7bb5963184513107f44405ca25a9a66"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="FindBack Handover Complete">6bd91d2f180513107f44405ca25a9adb</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>shirisha.m</sys_created_by>
+        <sys_created_on>2026-12-15 06:06:56</sys_created_on>
+        <sys_id>1c0c91a3184513107f44405ca25a9a3f</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-12-15 06:10:22</sys_updated_on>
+        <ui_id>087f4f7a-b5d3-4f9f-b401-1e34349693a6</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVXW/aMBT9K8jPUZQQilrepiKkSayV6MZLV0WOfVOsOU5mOxSG+O+7SZwQAeqo1Be0vPl+2Occnxs/74jgZEJGwIPwLhyzKIyiYRAMb0dhMo6ScMgjChASjyiaAVZqYLnmuF5TWVaB3e5HwakFHoc+K7UGZf0ylrmxsbCQ7fdYy4UpJN0uXQtG2EpIjrVk8vzikYJq3N2CJpPdUepSeJImILF00eI7xmu3RbXmOSszxBiLNjh3nVOXGXydYgabKjhh4BHYWFAcEEhKpQGPZFQh41xvycTqEgMaKH9UcttVrISyDdGMboz4gyePgqouBWTGnAjdMnYCNeF0Si19wp2ZLXWnVy4YmEYTDiktpb3vx5qCx8KKXDUtliay7c5lmamHRhHSbdC7j9IgCCgqnhXyhlb6tMrfFi3ImVC1JI6izBmV3Ypaq0VS2grOjoCEWuOMFoVQr3Gh87WomxFK5r9KXPipzN/wTCNelU9ZhdtHVak/w/i0Di+pFhWJb7gNNu89YrbmXlJjDlRQw/h3WSFpiDkKca1CLUFcO6FqZloU9gsetQYHfO+5AUhu3nMYuzsYqrfnYQg2sVEsTlGhhLJfB/efen+OqYFLfWwILoDYDsH3+urPQ3ZzcBKb93sHD03CTcHNp03B7TVNgaNx9WPwL/MHw3d/rz0n1X43PeMbi7/+n2UQRHwBeFEK+Knnzxd9zP0XYGzdPxMguTkDurU+ZIjOQtyQOLK/Sw6WLtk9BJ82A+E4qL8rmoT/5j14+Qv1ey3sEgkAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=1c0c91a3184513107f44405ca25a9a3f"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=6bd91d2f180513107f44405ca25a9adb"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=6bd91d2f180513107f44405ca25a9adb"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=6bd91d2f180513107f44405ca25a9adb"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=6bd91d2f180513107f44405ca25a9adb"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>changed_fields</element>
+        <help/>
+        <hint/>
+        <label>Changed Fields</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_6bd91d2f180513107f44405ca25a9adb</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>shirisha.m</sys_created_by>
+        <sys_created_on>2026-12-15 05:58:03</sys_created_on>
+        <sys_id>0af9d96f180513107f44405ca25a9a1c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="FindBack" source="x_snc_findback">69177c3195c913107f448240c9fd199e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>shirisha.m</sys_updated_by>
+        <sys_updated_on>2026-12-15 05:58:03</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_6bd91d2f180513107f44405ca25a9adb</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>shirisha.m</sys_created_by>
+        <sys_created_on>2026-12-15 05:58:03</sys_created_on>
+        <sys_id>46f9d96f180513107f44405ca25a9a05</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="FindBack" source="x_snc_findback">69177c3195c913107f448240c9fd199e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>shirisha.m</sys_updated_by>
+        <sys_updated_on>2026-12-15 05:58:03</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_6bd91d2f180513107f44405ca25a9adb</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>shirisha.m</sys_created_by>
+        <sys_created_on>2026-12-15 05:58:03</sys_created_on>
+        <sys_id>4ef9d96f180513107f44405ca25a9a10</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="FindBack" source="x_snc_findback">69177c3195c913107f448240c9fd199e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>shirisha.m</sys_updated_by>
+        <sys_updated_on>2026-12-15 05:58:03</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_6bd91d2f180513107f44405ca25a9adb"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_6bd91d2f180513107f44405ca25a9adb"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>When ID is checked and the claimant acknowledges receipt, close the handover and mark the lost and found items as Returned.</description>
+        <flow_priority>MEDIUM</flow_priority>
+        <internal_name>findback_handover_complete</internal_name>
+        <label_cache>[{"name":"Updated_1.current","label":"Trigger - Record Updated➛Handover Task Record","reference":"x_snc_findback_handover_task","reference_display":"Handover Task","type":"reference","base_type":"reference","usedInstances":{"ba46a3b9-05da-4731-a640-b5601c8f8e3f":["record"]},"attributes":{}},{"name":"Updated_1.run_start_date_time","label":"Trigger - Record Updated➛Run Start Date/Time","type":"glide_date_time","base_type":"glide_date_time","usedInstances":{"ba46a3b9-05da-4731-a640-b5601c8f8e3f":["u_handed_over_at"]},"attributes":{"test_input_hidden":"true"}},{"name":"Updated_1.current.u_found_item","label":"Trigger - Record Updated➛Handover Task Record➛Found item","reference":"x_snc_findback_found_item","reference_display":"Found Item","type":"reference","base_type":"reference","parent_table_name":"x_snc_findback_handover_task","column_name":"u_found_item","usedInstances":{"fb6449b1-dae0-47a1-9062-df4e91379546":["record"]}},{"name":"Updated_1.current.u_lost_item","label":"Trigger - Record Updated➛Handover Task Record➛Lost item","reference":"x_snc_findback_lost_item","reference_display":"Lost Item","type":"reference","base_type":"reference","parent_table_name":"x_snc_findback_handover_task","column_name":"u_lost_item","usedInstances":{"087f4f7a-b5d3-4f9f-b401-1e34349693a6":["record"]}}]</label_cache>
+        <master>true</master>
+        <name>FindBack Handover Complete</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="FindBack Handover Complete">6bd91d2f180513107f44405ca25a9adb</parent_flow>
+        <remote_trigger_id/>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>shirisha.m</sys_created_by>
+        <sys_created_on>2026-12-15 06:09:10</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>b48c51e3184513107f44405ca25a9a69</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>shirisha.m</sys_updated_by>
+        <sys_updated_on>2026-12-15 06:09:10</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=b48c51e3184513107f44405ca25a9a69"/>
+    <sys_variable_value action="delete_multiple" query="document_key=b48c51e3184513107f44405ca25a9a69"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=b48c51e3184513107f44405ca25a9a69"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=b48c51e3184513107f44405ca25a9a69^sys_idNOT INf48c51e3184513107f44405ca25a9a6a"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>b48c51e3184513107f44405ca25a9a69</id>
+        <name>FindBack Handover Complete</name>
+        <sys_created_by>shirisha.m</sys_created_by>
+        <sys_created_on>2026-12-15 06:09:10</sys_created_on>
+        <sys_id>f48c51e3184513107f44405ca25a9a6a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>shirisha.m</sys_updated_by>
+        <sys_updated_on>2026-12-15 06:09:10</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=f48c51e3184513107f44405ca25a9a6a"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=b48c51e3184513107f44405ca25a9a69^sys_idNOT IN3c8c51e3184513107f44405ca25a9a7b,788c51e3184513107f44405ca25a9a6b,b88c51e3184513107f44405ca25a9a86"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>child_label=FDChangeDetails,child_name=FDChangeDetails,child_type=object,child_type_label=Object,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=array.object,uiTypeLabel=Array.Object</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>changed_fields</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Changed Fields</label>
+        <mandatory>false</mandatory>
+        <max_length>4000</max_length>
+        <model display_value="FindBack Handover Complete">b48c51e3184513107f44405ca25a9a69</model>
+        <model_id>b48c51e3184513107f44405ca25a9a69</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_b48c51e3184513107f44405ca25a9a69</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>shirisha.m</sys_created_by>
+        <sys_created_on>2026-12-15 06:09:10</sys_created_on>
+        <sys_id>3c8c51e3184513107f44405ca25a9a7b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>shirisha.m</sys_updated_by>
+        <sys_updated_on>2026-12-15 06:09:10</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=3c8c51e3184513107f44405ca25a9a7b"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="FindBack Handover Complete">b48c51e3184513107f44405ca25a9a69</model>
+        <model_id>b48c51e3184513107f44405ca25a9a69</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_b48c51e3184513107f44405ca25a9a69</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>shirisha.m</sys_created_by>
+        <sys_created_on>2026-12-15 06:09:10</sys_created_on>
+        <sys_id>788c51e3184513107f44405ca25a9a6b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>shirisha.m</sys_updated_by>
+        <sys_updated_on>2026-12-15 06:09:10</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=788c51e3184513107f44405ca25a9a6b"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="FindBack Handover Complete">b48c51e3184513107f44405ca25a9a69</model>
+        <model_id>b48c51e3184513107f44405ca25a9a69</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_b48c51e3184513107f44405ca25a9a69</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>shirisha.m</sys_created_by>
+        <sys_created_on>2026-12-15 06:09:10</sys_created_on>
+        <sys_id>b88c51e3184513107f44405ca25a9a86</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>shirisha.m</sys_updated_by>
+        <sys_updated_on>2026-12-15 06:09:10</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=b88c51e3184513107f44405ca25a9a86"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=b48c51e3184513107f44405ca25a9a69"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=b48c51e3184513107f44405ca25a9a69"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=b48c51e3184513107f44405ca25a9a69^sys_idNOT IN388c51e3184513107f44405ca25a9a99"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="FindBack Handover Complete">b48c51e3184513107f44405ca25a9a69</flow>
+        <generation_source/>
+        <name>Updated</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>shirisha.m</sys_created_by>
+        <sys_created_on>2026-12-15 06:09:10</sys_created_on>
+        <sys_id>388c51e3184513107f44405ca25a9a99</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>shirisha.m</sys_updated_by>
+        <sys_updated_on>2026-12-15 06:09:10</sys_updated_on>
+        <trigger_definition display_value="Updated">bb695e60c31322002841b63b12d3aea5</trigger_definition>
+        <trigger_inputs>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</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_update</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=b48c51e3184513107f44405ca25a9a69^sys_idNOT IN748c51e3184513107f44405ca25a9a97,3c8c51e3184513107f44405ca25a9a97,f08c51e3184513107f44405ca25a9a98"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="FindBack Handover Complete">b48c51e3184513107f44405ca25a9a69</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>shirisha.m</sys_created_by>
+        <sys_created_on>2026-12-15 06:09:10</sys_created_on>
+        <sys_id>748c51e3184513107f44405ca25a9a97</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_updated_by>shirisha.m</sys_updated_by>
+        <sys_updated_on>2026-12-15 06:09:10</sys_updated_on>
+        <ui_id>ba46a3b9-05da-4731-a640-b5601c8f8e3f</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVXU/bMBT9K5WfqyppAEHfJiq0SQwkYLwwsG5sh1o4TuaPQlf1v+/GdkoEiIHEHtD6dr/sc0/Pia/WRHIyIzuCZ/lBvseKvCimWTbd38nLvaLMp7wAIXIyJhpqgZ1GsMZwjJegfJdYr3+0HJzgNJ8wb4zQbrPBOpe2VbC6TG2YYQupONbJ7Op6TFoweKIThszWT0pvhaSgFApbz3pMTzG6VdvFvGG+RlxU9snjNDlPldG3OVZwqIOTZ2MiHpzQXCCQCpQVY1KDxi0bsyIzZzwmjAB+qtVq27GQ2sVFa3iw8jfevJN1fZXAzVgiYRvSRFBMV3NwcI4nM+fNlq9GMmEjJ1xU4JU7HOZiw2nrZKPjiINS9dON8rU+iYyQ7QGD/8NbBCHabs8OeVyrOl8092c9yCOpAyVpRdUwUNsInDOy9K6DsyZCicBxDW0r9S1tTbOUYRih1JNbhcGkUs093mnlrZ4A63BPkFWYHGF+HtKXYGS3xHc8Boc3Y2JX9lCBtY+rIIf0l++QxMXSCjSwECigQQndMDOydV/wqqVIwDfjJPpy9zWFsYNHQQ3OfBT+A7Wa0QoZKoHd0QUKpFkKQx3Yu+f6/5rKo4tYfp8Z3gC1N8NFkMDL0JMfnuWOh7Ojk1hIbtj9MDfsfyY3pDU+vR3+ZoJs+upndqCkoHs7MIAPmscPf5A9uJ8+ywo+fA+M19Q6MI52GepkLTabG8w4EZuLGwioYhSQPbfOP7vnfR58A1O9B4+kUNy+QF1vQFHjgog0UvnEhKk4ukzF7bP0YU7M97Lw+0R+/G9ep+s/cVYQu5QJAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=748c51e3184513107f44405ca25a9a97"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="FindBack Handover Complete">b48c51e3184513107f44405ca25a9a69</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>shirisha.m</sys_created_by>
+        <sys_created_on>2026-12-15 06:09:10</sys_created_on>
+        <sys_id>3c8c51e3184513107f44405ca25a9a97</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_updated_by>shirisha.m</sys_updated_by>
+        <sys_updated_on>2026-12-15 06:09:10</sys_updated_on>
+        <ui_id>fb6449b1-dae0-47a1-9062-df4e91379546</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVXWvbMBT9K0HPwdhxGtq8jYbAoGuh3fLSFSNL142YLHv6SJOF/Pdd27JjktCl0Jcwv+l+SOccnWs9b4ngZErGwMPoJpqwOIrjURiOrsdROonTaMRjChCRIVE0B6zUwArNcb2i0lWB7fZHyakFnkQBc1qDsoFLssIpnggL+W6HxVyYUtLNwvdghC2F5FhMps8vQ1JSjdtb0GS6PUidi0/SFCSWPrYADwHbTVmtecFcjiAT0QbvfOfMZwZfZ5jBpgpOFA4JrC0oDggko9LAkORUIeVCb8jUaocBDZQ/KLnpKpZC2YZoTtdG/MGTx2FVlwEyY16Ebpl4gZpwNqOWPuHOzDrd6VUIBqbRhENGnbS3/VhT8FBaUaimxdJUtt2FdLm6bxQh3Qa9+3AGQUBZ8ayQN7Syp2Xx9tiCnAtVS+IpyoJR2a2otVqkzlZwtgQk1BrntCyFek1KXaxE3YxQ8uBV4iLIZPGGZxrxqgLKKtwBqkqDOcZndXhBtahIfMNtsHk3JGZjbiU1Zk8FNUx+uwpJQ8xTSGoVagmS2glVM9OitF/wqBV44Luhn4D06j2HsZu9oXp77qdgnRjFkgwVSin71bP/sfnnVW7gcx8bgzNAtmPwvb7806D9JBzF7vq9g/sm4efg6tPm4PqS5sDTuPhB+Jf9w9G7P9iek2rHm571jcW//08XhjG6FS9KAT82/emij7n/DIyt++cCJDcnQLfWhxzRWUgaEgf298nBwie7p+DTZiCahPV3QZPw37wIL38Bu1rdPhUJAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=3c8c51e3184513107f44405ca25a9a97"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="FindBack Handover Complete">b48c51e3184513107f44405ca25a9a69</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>shirisha.m</sys_created_by>
+        <sys_created_on>2026-12-15 06:09:10</sys_created_on>
+        <sys_id>f08c51e3184513107f44405ca25a9a98</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_updated_by>shirisha.m</sys_updated_by>
+        <sys_updated_on>2026-12-15 06:09:10</sys_updated_on>
+        <ui_id>087f4f7a-b5d3-4f9f-b401-1e34349693a6</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVXW/aMBT9K8jPUZQQilrepiKkSayV6MZLV0WOfVOsOU5mOxSG+O+7SZwQAeqo1Be0vPl+2Occnxs/74jgZEJGwIPwLhyzKIyiYRAMb0dhMo6ScMgjChASjyiaAVZqYLnmuF5TWVaB3e5HwakFHoc+K7UGZf0ylrmxsbCQ7fdYy4UpJN0uXQtG2EpIjrVk8vzikYJq3N2CJpPdUepSeJImILF00eI7xmu3RbXmOSszxBiLNjh3nVOXGXydYgabKjhh4BHYWFAcEEhKpQGPZFQh41xvycTqEgMaKH9UcttVrISyDdGMboz4gyePgqouBWTGnAjdMnYCNeF0Si19wp2ZLXWnVy4YmEYTDiktpb3vx5qCx8KKXDUtliay7c5lmamHRhHSbdC7j9IgCCgqnhXyhlb6tMrfFi3ImVC1JI6izBmV3Ypaq0VS2grOjoCEWuOMFoVQr3Gh87WomxFK5r9KXPipzN/wTCNelU9ZhdtHVak/w/i0Di+pFhWJb7gNNu89YrbmXlJjDlRQw/h3WSFpiDkKca1CLUFcO6FqZloU9gsetQYHfO+5AUhu3nMYuzsYqrfnYQg2sVEsTlGhhLJfB/efen+OqYFLfWwILoDYDsH3+urPQ3ZzcBKb93sHD03CTcHNp03B7TVNgaNx9WPwL/MHw3d/rz0n1X43PeMbi7/+n2UQRHwBeFEK+Knnzxd9zP0XYGzdPxMguTkDurU+ZIjOQtyQOLK/Sw6WLtk9BJ82A+E4qL8rmoT/5j14+Qv1ey3sEgkAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=f08c51e3184513107f44405ca25a9a98"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=b48c51e3184513107f44405ca25a9a69"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=b48c51e3184513107f44405ca25a9a69"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=b48c51e3184513107f44405ca25a9a69"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=b48c51e3184513107f44405ca25a9a69"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_b48c51e3184513107f44405ca25a9a69</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>shirisha.m</sys_created_by>
+        <sys_created_on>2026-12-15 06:09:10</sys_created_on>
+        <sys_id>308c51e3184513107f44405ca25a9a8d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="FindBack" source="x_snc_findback">69177c3195c913107f448240c9fd199e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>shirisha.m</sys_updated_by>
+        <sys_updated_on>2026-12-15 06:09:10</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_b48c51e3184513107f44405ca25a9a69</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>shirisha.m</sys_created_by>
+        <sys_created_on>2026-12-15 06:09:10</sys_created_on>
+        <sys_id>388c51e3184513107f44405ca25a9a77</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="FindBack" source="x_snc_findback">69177c3195c913107f448240c9fd199e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>shirisha.m</sys_updated_by>
+        <sys_updated_on>2026-12-15 06:09:10</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>changed_fields</element>
+        <help/>
+        <hint/>
+        <label>Changed Fields</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_b48c51e3184513107f44405ca25a9a69</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>shirisha.m</sys_created_by>
+        <sys_created_on>2026-12-15 06:09:10</sys_created_on>
+        <sys_id>b48c51e3184513107f44405ca25a9a82</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="FindBack" source="x_snc_findback">69177c3195c913107f448240c9fd199e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>shirisha.m</sys_updated_by>
+        <sys_updated_on>2026-12-15 06:09:10</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_b48c51e3184513107f44405ca25a9a69"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_b48c51e3184513107f44405ca25a9a69"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>6bd91d2f180513107f44405ca25a9adb</sys_id>
+        <latest_snapshot>b48c51e3184513107f44405ca25a9a69</latest_snapshot>
+        <compiler_build>glide-australia-02-11-2026__patch3-hotfix1-06-18-2026_06-19-2026_0938.zip</compiler_build>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=6bd91d2f180513107f44405ca25a9adb^sys_idNOT IN058c51e3184513107f44405ca25a9aa5"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.OncePerRecord</binding_strategy>
+        <plan>{"@class":"com.snc.process_flow.engine.serialization.plan_data.ChunkingPlanData","chunk_data":{"table":"sys_flow_trigger_plan","id":"058c51e3184513107f44405ca25a9aa5","name":"plan","plan_signature":null},"plan_data":"CHUNKING_PLAN"}</plan>
+        <plan_id>6bd91d2f180513107f44405ca25a9adb</plan_id>
+        <snapshot>52cc99e3184513107f44405ca25a9ac5</snapshot>
+        <sys_created_by>shirisha.m</sys_created_by>
+        <sys_created_on>2026-12-15 06:09:11</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>058c51e3184513107f44405ca25a9aa5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>shirisha.m</sys_updated_by>
+        <sys_updated_on>2026-12-15 06:09:11</sys_updated_on>
+        <trigger display_value="">098c51e3184513107f44405ca25a9aa3</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=6bd91d2f180513107f44405ca25a9adb"/>
+</record_update>

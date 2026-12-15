@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_catalog">
+    <sc_cat_item_catalog action="INSERT_OR_UPDATE">
+        <sc_cat_item display_value="Report a Found Item">2091922f18c913107f44405ca25a9a29</sc_cat_item>
+        <sc_catalog display_value="Service Catalog">e0d08b13c3330100c8b837659bba8fb4</sc_catalog>
+        <sys_class_name>sc_cat_item_catalog</sys_class_name>
+        <sys_created_by>mahitha.k</sys_created_by>
+        <sys_created_on>2026-12-15 10:28:22</sys_created_on>
+        <sys_id>f9d75e67188d13107f44405ca25a9a70</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Service Catalog.Report a Found Item</sys_name>
+        <sys_package display_value="FindBack" source="x_snc_findback">69177c3195c913107f448240c9fd199e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
+        <sys_update_name>sc_cat_item_catalog_f9d75e67188d13107f44405ca25a9a70</sys_update_name>
+        <sys_updated_by>mahitha.k</sys_updated_by>
+        <sys_updated_on>2026-12-15 10:28:22</sys_updated_on>
+    </sc_cat_item_catalog>
+</record_update>

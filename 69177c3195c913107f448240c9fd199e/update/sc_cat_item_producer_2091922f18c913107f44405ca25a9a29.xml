@@ -73,7 +73,7 @@
 * To access the variables, use `producer.var1` where var1 is the name of the variable
 * To access the Record Producer use `cat_item`
 */]]></save_script>
-        <sc_catalogs/>
+        <sc_catalogs>e0d08b13c3330100c8b837659bba8fb4</sc_catalogs>
         <sc_ic_item_staging/>
         <sc_ic_version/>
         <sc_template/>
@@ -83,7 +83,8 @@
 * Don't use `current.setValue('sys_class_name', 'xxx')` as this will trigger reparent flow and can cause data loss
 * Avoid `current.setAbortAction()` and generate a separate record
 * Use `producer.var1` to access variables
-*/]]></script>
+*/
+current.found_by = gs.getUserID();]]></script>
         <secondary_owners/>
         <short_description>Found something on campus? Hand it in here.</short_description>
         <show_variable_help_on_load>false</show_variable_help_on_load>
@@ -93,14 +94,14 @@
         <sys_created_by>mahitha.k</sys_created_by>
         <sys_created_on>2026-12-15 10:02:33</sys_created_on>
         <sys_id>2091922f18c913107f44405ca25a9a29</sys_id>
-        <sys_mod_count>7</sys_mod_count>
+        <sys_mod_count>12</sys_mod_count>
         <sys_name>Report a Found Item</sys_name>
         <sys_package display_value="FindBack" source="x_snc_findback">69177c3195c913107f448240c9fd199e</sys_package>
         <sys_policy/>
         <sys_scope display_value="FindBack">69177c3195c913107f448240c9fd199e</sys_scope>
         <sys_update_name>sc_cat_item_producer_2091922f18c913107f44405ca25a9a29</sys_update_name>
-        <sys_updated_by>system</sys_updated_by>
-        <sys_updated_on>2026-12-15 10:18:33</sys_updated_on>
+        <sys_updated_by>mahitha.k</sys_updated_by>
+        <sys_updated_on>2026-12-15 10:28:22</sys_updated_on>
         <table_name>x_snc_findback_found_item</table_name>
         <taxonomy_topic/>
         <template/>
@@ -109,7 +110,7 @@
         <type>item</type>
         <use_sc_layout>true</use_sc_layout>
         <vendor/>
-        <version>7</version>
+        <version>12</version>
         <view/>
         <visible_bundle>true</visible_bundle>
         <visible_guide>true</visible_guide>

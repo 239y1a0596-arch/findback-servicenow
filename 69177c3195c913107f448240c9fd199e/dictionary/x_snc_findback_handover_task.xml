@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="98d39c32910153107f44b853a171ba14" extends="task" label="Handover Task" max_length="40" name="x_snc_findback_handover_task" type="collection"/>
+</database>

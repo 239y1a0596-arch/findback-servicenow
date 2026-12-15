@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="604e398ec58113107f44b47a7aaedbb4" label="Lost Item" max_length="40" name="x_snc_findback_lost_item" type="collection">
+        <element attributes="edge_encryption_enabled=true" label="Private detail" max_length="1000" name="private_detail" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Brand" max_length="40" name="brand" type="string"/>
+        <element attributes="encode_utf8=false" label="Reported by" max_length="32" name="reported_by" reference="sys_user" type="reference"/>
+        <element attributes="ignore_filter_on_new=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Contact phone" max_length="40" name="contact_phone" type="string"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Colour" max_length="40" name="colour" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Brown" sequence="10" value="Brown"/>
+                <element inactive_on_update="false" label="Green" sequence="6" value="Green"/>
+                <element inactive_on_update="false" label="Grey" sequence="2" value="Grey"/>
+                <element inactive_on_update="false" label="Purple" sequence="9" value="Purple"/>
+                <element inactive_on_update="false" label="Red" sequence="5" value="Red"/>
+                <element inactive_on_update="false" label="Other" sequence="13" value="Other"/>
+                <element inactive_on_update="false" label="Pink" sequence="8" value="Pink"/>
+                <element inactive_on_update="false" label="Blue" sequence="4" value="Blue"/>
+                <element inactive_on_update="false" label="White" sequence="1" value="White"/>
+                <element inactive_on_update="false" label="Multicolor" sequence="12" value="Multicolor"/>
+                <element inactive_on_update="false" label="Yellow" sequence="7" value="Yellow"/>
+                <element inactive_on_update="false" label="Silver" sequence="3" value="Silver"/>
+                <element inactive_on_update="false" label="Black" sequence="0" value="Black"/>
+                <element inactive_on_update="false" label="Gold" sequence="11" value="Gold"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" label="Last Seen at" max_length="40" name="last_seen_at" type="glide_date_time"/>
+        <element attributes="edge_encryption_enabled=true" label="Description" max_length="4000" name="description" type="string"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" default="Open" label="State" max_length="40" name="state" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Matched" sequence="1" value="Matched"/>
+                <element inactive="true" inactive_on_update="true" label="Under" sequence="0" value="Under"/>
+                <element inactive_on_update="false" label="Closed" sequence="4" value="Closed"/>
+                <element inactive_on_update="false" label="Open" sequence="0" value="Open"/>
+                <element inactive_on_update="false" label="Returned" sequence="3" value="Returned"/>
+                <element inactive_on_update="false" label="Under Verification" sequence="2" value="Under Verification"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Category" max_length="40" name="category" type="string">
+            <choice>
+                <element inactive="true" inactive_on_update="true" label="Laptap" sequence="0" value="Laptap"/>
+                <element inactive_on_update="false" label="Wallet" sequence="2" value="Wallet"/>
+                <element inactive_on_update="false" label="Calculator" sequence="9" value="Calculator"/>
+                <element inactive_on_update="false" label="Earphones" sequence="6" value="Earphones"/>
+                <element inactive_on_update="false" label="ID Card" sequence="1" value="ID Card"/>
+                <element inactive_on_update="false" label="Keys" sequence="8" value="Keys"/>
+                <element inactive_on_update="false" label="Book" sequence="5" value="Book"/>
+                <element inactive_on_update="false" label="Laptop" sequence="12" value="Laptop"/>
+                <element inactive_on_update="false" label="Water Bottle" sequence="4" value="Water Bottle"/>
+                <element inactive_on_update="false" label="Mobile Phone" sequence="0" value="Mobile Phone"/>
+                <element inactive_on_update="false" label="Smartwatch" sequence="7" value="Smartwatch"/>
+                <element inactive_on_update="false" label="Other" sequence="11" value="Other"/>
+                <element inactive_on_update="false" label="Bag" sequence="3" value="Bag"/>
+                <element inactive_on_update="false" label="Charger" sequence="10" value="Charger"/>
+            </choice>
+        </element>
+        <element attributes="encode_utf8=false" label="Location" max_length="32" name="location" reference="x_snc_findback_location" type="reference"/>
+        <index name="index">
+            <element name="location"/>
+        </index>
+        <index name="index2">
+            <element name="reported_by"/>
+        </index>
+    </element>
+</database>

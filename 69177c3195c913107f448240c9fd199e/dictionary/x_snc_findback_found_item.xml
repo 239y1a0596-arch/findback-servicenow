@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="f00cdf5ab58913107f446a934dd0dc0a" label="Found Item" max_length="40" name="x_snc_findback_found_item" type="collection">
+        <element choice="3" label="Colour" max_length="40" name="colour" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Yellow" sequence="7" value="yellow"/>
+                <element inactive_on_update="false" label="Silver" sequence="3" value="silver"/>
+                <element inactive_on_update="false" label="Gold" sequence="11" value="gold"/>
+                <element inactive_on_update="false" label="Green" sequence="6" value="green"/>
+                <element inactive_on_update="false" label="Grey" sequence="2" value="grey"/>
+                <element inactive_on_update="false" label="Brown" sequence="10" value="brown"/>
+                <element inactive_on_update="false" label="Red" sequence="5" value="red"/>
+                <element inactive_on_update="false" label="White" sequence="1" value="white"/>
+                <element inactive_on_update="false" label="Other" sequence="13" value="other"/>
+                <element inactive_on_update="false" label="Purple" sequence="9" value="purple"/>
+                <element inactive_on_update="false" label="Blue" sequence="4" value="blue"/>
+                <element inactive_on_update="false" label="Black" sequence="0" value="black"/>
+                <element inactive_on_update="false" label="Multicolour" sequence="12" value="multicolour"/>
+                <element inactive_on_update="false" label="Pink" sequence="8" value="pink"/>
+            </choice>
+        </element>
+        <element attributes="ignore_filter_on_new=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element choice="3" default="In Storage" label="State" max_length="40" name="state" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Under Verification" sequence="2" value="under_verification"/>
+                <element inactive_on_update="false" label="Escalated" sequence="4" value="escalated"/>
+                <element inactive_on_update="false" label="Returned" sequence="3" value="returned"/>
+                <element inactive_on_update="false" label="In Storage" sequence="0" value="in_storage"/>
+                <element inactive_on_update="false" label="Matched" sequence="1" value="matched"/>
+            </choice>
+        </element>
+        <element label="Identifying marks" max_length="500" name="identifying_marks" type="string"/>
+        <element label="Found by" max_length="32" name="found_by" reference="sys_user" type="reference"/>
+        <element label="Brand" max_length="50" name="brand" type="string"/>
+        <element label="Storage location" max_length="32" name="storage_location" reference="x_snc_findback_location" type="reference"/>
+        <element label="Description" max_length="1000" name="description" type="string"/>
+        <element label="Location" max_length="32" name="location" reference="x_snc_findback_location" type="reference"/>
+        <element label="Found at" max_length="40" name="found_at" type="glide_date_time"/>
+        <element choice="3" label="Category" max_length="40" name="category" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Earphones" sequence="7" value="Earphones"/>
+                <element inactive_on_update="false" label="Laptop" sequence="0" value="Laptop"/>
+                <element inactive_on_update="false" label="Wallet" sequence="3" value="Wallet"/>
+                <element inactive_on_update="false" label="Charger" sequence="11" value="Charger"/>
+                <element inactive_on_update="false" label="Calculator" sequence="10" value="Calculator"/>
+                <element inactive_on_update="false" label="Book" sequence="6" value="Book"/>
+                <element inactive_on_update="false" label="ID Card" sequence="2" value="ID Card"/>
+                <element inactive_on_update="false" label="Water Bottle" sequence="5" value="Water Bottle"/>
+                <element inactive_on_update="false" label="Keys" sequence="9" value="Keys"/>
+                <element inactive="true" inactive_on_update="true" label="Escalated" sequence="4" value="escalated"/>
+                <element inactive="true" inactive_on_update="true" label="Storage" sequence="0" value="storage"/>
+                <element inactive="true" inactive_on_update="true" label="Matched" sequence="1" value="matched"/>
+                <element inactive="true" inactive_on_update="true" label="Under Verification" sequence="2" value="under_verification"/>
+                <element inactive="true" inactive_on_update="true" label="Returned" sequence="3" value="returned"/>
+                <element inactive_on_update="false" label="Other" sequence="12" value="Other"/>
+                <element inactive_on_update="false" label="Smartwatch" sequence="8" value="Smartwatch"/>
+                <element inactive_on_update="false" label="Mobile Phone" sequence="1" value="Mobile Phone"/>
+                <element inactive_on_update="false" label="Bag" sequence="4" value="Bag"/>
+            </choice>
+        </element>
+        <index name="index">
+            <element name="found_by"/>
+        </index>
+        <index name="index2">
+            <element name="storage_location"/>
+        </index>
+        <index name="index3">
+            <element name="location"/>
+        </index>
+    </element>
+</database>

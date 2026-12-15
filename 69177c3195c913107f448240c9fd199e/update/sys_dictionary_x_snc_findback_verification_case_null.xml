@@ -53,7 +53,6 @@
         <sys_class_name>sys_dictionary</sys_class_name>
         <sys_created_by>chaitanya.k</sys_created_by>
         <sys_created_on>2026-12-12 16:36:03</sys_created_on>
-        <sys_id>223f44f691cd13107f44b853a171ba4e</sys_id>
         <sys_name>x_snc_findback_verification_case</sys_name>
         <sys_package display_value="FindBack" source="x_snc_findback">69177c3195c913107f448240c9fd199e</sys_package>
         <sys_policy/>

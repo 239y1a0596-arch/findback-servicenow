@@ -6,7 +6,6 @@
             <sys_class_name>sys_choice_set</sys_class_name>
             <sys_created_by>shirisha.m</sys_created_by>
             <sys_created_on>2026-12-11 18:08:45</sys_created_on>
-            <sys_id>eeda1bd6b58913107f446a934dd0dc9b</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_name>confidence</sys_name>
             <sys_package display_value="FindBack" source="x_snc_findback">69177c3195c913107f448240c9fd199e</sys_package>
@@ -30,7 +29,6 @@
             <sys_created_on>2026-12-11 18:08:45</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>c5ca1bd6b58913107f446a934dd0dc95</sys_id>
             <sys_mod_count>1</sys_mod_count>
             <sys_updated_by>shirisha.m</sys_updated_by>
             <sys_updated_on>2026-12-11 18:08:51</sys_updated_on>
@@ -50,7 +48,6 @@
             <sys_created_on>2026-12-11 18:10:19</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>c62b9b12b58913107f446a934dd0dc71</sys_id>
             <sys_mod_count>1</sys_mod_count>
             <sys_updated_by>shirisha.m</sys_updated_by>
             <sys_updated_on>2026-12-11 18:10:26</sys_updated_on>
@@ -70,7 +67,6 @@
             <sys_created_on>2026-12-11 18:10:05</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>2ada5752b58913107f446a934dd0dca5</sys_id>
             <sys_mod_count>1</sys_mod_count>
             <sys_updated_by>shirisha.m</sys_updated_by>
             <sys_updated_on>2026-12-11 18:10:15</sys_updated_on>

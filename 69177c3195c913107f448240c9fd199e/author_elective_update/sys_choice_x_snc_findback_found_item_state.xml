@@ -6,7 +6,6 @@
             <sys_class_name>sys_choice_set</sys_class_name>
             <sys_created_by>shirisha.m</sys_created_by>
             <sys_created_on>2026-12-11 18:36:23</sys_created_on>
-            <sys_id>9b21a716b5c913107f446a934dd0dcef</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_name>state</sys_name>
             <sys_package display_value="FindBack" source="x_snc_findback">69177c3195c913107f448240c9fd199e</sys_package>
@@ -30,7 +29,6 @@
             <sys_created_on>2026-12-11 18:36:23</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>9321a716b5c913107f446a934dd0dcef</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>shirisha.m</sys_updated_by>
             <sys_updated_on>2026-12-11 18:36:23</sys_updated_on>
@@ -50,7 +48,6 @@
             <sys_created_on>2026-12-11 18:36:23</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>d321a716b5c913107f446a934dd0dcf1</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>shirisha.m</sys_updated_by>
             <sys_updated_on>2026-12-11 18:36:23</sys_updated_on>
@@ -70,7 +67,6 @@
             <sys_created_on>2026-12-11 18:36:23</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>1b21a716b5c913107f446a934dd0dcf2</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>shirisha.m</sys_updated_by>
             <sys_updated_on>2026-12-11 18:36:23</sys_updated_on>
@@ -90,7 +86,6 @@
             <sys_created_on>2026-12-11 18:36:23</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>5f21a716b5c913107f446a934dd0dcf3</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>shirisha.m</sys_updated_by>
             <sys_updated_on>2026-12-11 18:36:23</sys_updated_on>
@@ -110,7 +105,6 @@
             <sys_created_on>2026-12-11 18:36:23</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>5b21e716b5c913107f446a934dd0dc01</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>shirisha.m</sys_updated_by>
             <sys_updated_on>2026-12-11 18:36:23</sys_updated_on>

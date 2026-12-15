@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="31f75752b58913107f446a934dd0dc59" label="Match Candidate" max_length="40" name="x_snc_findback_match_candidate" type="collection">
+        <element attributes="ignore_filter_on_new=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element label="AI reasons" max_length="4000" name="ai_reasons" type="string"/>
+        <element choice="3" label="State" max_length="40" name="state" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Proposed" value="Proposed"/>
+                <element inactive_on_update="false" label="Under Verification" value="Under Verification"/>
+                <element inactive_on_update="false" label="Rejected" value="Rejected"/>
+                <element inactive_on_update="false" label="Approved" value="Approved"/>
+            </choice>
+        </element>
+        <element label="Lost Item" max_length="32" name="lost_item" reference="x_snc_findback_lost_item" type="reference"/>
+        <element label="Found item" max_length="32" name="found_item" reference="x_snc_findback_found_item" type="reference"/>
+        <element choice="3" label="Confidence" max_length="40" name="confidence" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Medium" value="Medium"/>
+                <element inactive_on_update="false" label="High" value="High"/>
+                <element inactive_on_update="false" label="Low" value="Low"/>
+            </choice>
+        </element>
+        <element label="Score" max_length="40" name="score" type="integer"/>
+        <index name="index">
+            <element name="lost_item"/>
+        </index>
+        <index name="index2">
+            <element name="found_item"/>
+        </index>
+    </element>
+</database>
